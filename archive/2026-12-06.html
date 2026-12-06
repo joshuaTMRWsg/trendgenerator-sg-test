@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>SG Trend Wire — 6 Dec 2026</title>
+<meta name="description" content="TMRW Tech daily Singapore social trend brief.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+  :root{
+    --paper:#F5F7F4;
+    --surface:#FFFFFF;
+    --surface-sunk:#ECEFEA;
+    --ink:#141A17;
+    --ink-soft:#4A5450;
+    --ink-faint:#77827D;
+    --rule:#D8DED7;
+    --rule-soft:#E6EAE4;
+    --pine:#123A32;
+    --pine-ink:#123A32;
+    --signal:#B4531A;
+    --risk:#A32B22;
+    --risk-bg:#FBEEEC;
+    --caution:#8A6008;
+    --caution-bg:#FBF3E2;
+    --clear:#2F6B4F;
+    --shadow:0 1px 2px rgba(20,26,23,.06);
+    --display:'Archivo','Helvetica Neue',Arial,sans-serif;
+    --body:'Source Serif 4',Georgia,'Times New Roman',serif;
+    --mono:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --paper:#0E1211;
+      --surface:#161C1A;
+      --surface-sunk:#111615;
+      --ink:#E6EBE7;
+      --ink-soft:#A3AEA8;
+      --ink-faint:#7C8781;
+      --rule:#2A3230;
+      --rule-soft:#212927;
+      --pine:#8FCBB8;
+      --pine-ink:#0E1211;
+      --signal:#E08544;
+      --risk:#EE8377;
+      --risk-bg:#241614;
+      --caution:#D9A63F;
+      --caution-bg:#231C10;
+      --clear:#6FBE95;
+      --shadow:0 1px 2px rgba(0,0,0,.4);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0E1211;
+    --surface:#161C1A;
+    --surface-sunk:#111615;
+    --ink:#E6EBE7;
+    --ink-soft:#A3AEA8;
+    --ink-faint:#7C8781;
+    --rule:#2A3230;
+    --rule-soft:#212927;
+    --pine:#8FCBB8;
+    --pine-ink:#0E1211;
+    --signal:#E08544;
+    --risk:#EE8377;
+    --risk-bg:#241614;
+    --caution:#D9A63F;
+    --caution-bg:#231C10;
+    --clear:#6FBE95;
+    --shadow:0 1px 2px rgba(0,0,0,.4);
+  }
+
+  *{box-sizing:border-box}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:16px;
+    line-height:1.55;
+    margin:0;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:0 24px 72px}
+  a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+  a:hover{border-bottom-color:var(--signal);color:var(--signal)}
+  a:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:2px}
+
+  /* ---------- masthead ---------- */
+  .masthead{border-bottom:2px solid var(--ink);padding:36px 0 14px;margin-bottom:0}
+  .org{
+    font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--signal);margin:0 0 10px
+  }
+  .masthead h1{
+    font-family:var(--display);font-weight:700;font-size:clamp(30px,6vw,46px);
+    line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance
+  }
+  .dateline{
+    display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;
+    margin-top:14px;font-family:var(--mono);font-size:12px;color:var(--ink-soft)
+  }
+  .dateline .sep{color:var(--rule)}
+
+  /* ---------- counters ---------- */
+  .counters{
+    display:flex;flex-wrap:wrap;gap:0;border-bottom:1px solid var(--rule);
+  }
+  .counter{
+    flex:1 1 120px;padding:14px 16px 15px;border-right:1px solid var(--rule-soft)
+  }
+  .counter:last-child{border-right:0}
+  .counter .n{
+    font-family:var(--mono);font-weight:600;font-size:22px;
+    font-variant-numeric:tabular-nums;line-height:1;display:block
+  }
+  .counter .k{
+    font-family:var(--display);font-size:10px;letter-spacing:.11em;text-transform:uppercase;
+    color:var(--ink-faint);margin-top:6px;display:block
+  }
+  .counter.hot .n{color:var(--signal)}
+  .counter.no .n{color:var(--risk)}
+
+  /* ---------- section headers ---------- */
+  .sec{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+  .sec-head h2{
+    font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.13em;
+    text-transform:uppercase;margin:0
+  }
+  .sec-head .note{font-family:var(--mono);font-size:11px;color:var(--ink-faint)}
+  .sec-rule{height:1px;background:var(--ink);margin-bottom:22px}
+
+  /* ---------- priority ---------- */
+  .prio{display:flex;flex-direction:column;gap:1px;background:var(--rule-soft);border:1px solid var(--rule);border-radius:3px;overflow:hidden}
+  .prio-row{display:flex;gap:16px;background:var(--surface);padding:15px 18px;align-items:flex-start}
+  .prio-tag{
+    font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    flex:0 0 96px;padding-top:3px;color:var(--ink-faint)
+  }
+  .prio-row.act .prio-tag{color:var(--clear)}
+  .prio-row.build .prio-tag{color:var(--signal)}
+  .prio-row.avoid .prio-tag{color:var(--risk)}
+  .prio-row p{margin:0;font-size:15px}
+  .prio-row strong{font-weight:600}
+
+  /* ---------- trends ---------- */
+  .trend{padding:22px 0;border-bottom:1px solid var(--rule-soft)}
+  .trend:last-child{border-bottom:0}
+  .trend-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:9px}
+  .trend-top h3{
+    font-family:var(--display);font-weight:600;font-size:19px;letter-spacing:-.01em;margin:0
+  }
+  .heat{
+    font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+    padding:3px 8px;border-radius:2px;white-space:nowrap
+  }
+  .heat.peak{background:var(--risk-bg);color:var(--risk)}
+  .heat.rise{background:var(--caution-bg);color:var(--caution)}
+  .heat.cool{background:var(--surface-sunk);color:var(--ink-faint)}
+  .trend dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:5px 14px;align-items:baseline}
+  .trend dt{
+    font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--ink-faint);padding-top:5px
+  }
+  .trend dd{margin:0;font-size:15.5px}
+  .trend dd.angle{color:var(--ink)}
+  .trend dd.risk{color:var(--caution);font-size:14.5px}
+    .src{font-family:var(--mono);font-size:11.5px;word-break:break-all;color:var(--ink-faint)}
+  .src a{border-bottom-color:var(--rule-soft)}
+
+
+  .trend dd.none{color:var(--ink-faint);font-size:14.5px;font-style:italic}
+  .trend .cal-ideas{margin-top:1px}
+
+  /* ---------- no-go ---------- */
+  .nogo{border-left:3px solid var(--risk);background:var(--risk-bg);border-radius:0 3px 3px 0;padding:4px 0}
+  .nogo-item{padding:12px 18px;display:flex;gap:13px;align-items:flex-start}
+  .nogo-item + .nogo-item{border-top:1px solid color-mix(in srgb,var(--risk) 16%,transparent)}
+  .nogo-item h4{
+    font-family:var(--display);font-weight:700;font-size:13px;margin:0 0 2px;color:var(--risk)
+  }
+  .nogo-item p{margin:0;font-size:14.5px;color:var(--ink-soft)}
+  .nogo-x{color:var(--risk);font-family:var(--mono);font-size:13px;font-weight:600;padding-top:1px}
+
+  /* ---------- calendar ---------- */
+  .cal{display:flex;flex-direction:column}
+  .cal-row{
+    display:grid;grid-template-columns:88px 42px 1fr;gap:16px;
+    padding:13px 0;border-bottom:1px solid var(--rule-soft);align-items:baseline
+  }
+  .cal-row:last-child{border-bottom:0}
+  .cal-date{
+    font-family:var(--mono);font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums;
+    color:var(--ink);white-space:nowrap
+  }
+  .cal-away{
+    font-family:var(--mono);font-size:12px;font-variant-numeric:tabular-nums;
+    color:var(--ink-faint);text-align:right
+  }
+  .cal-body h4{font-family:var(--display);font-weight:600;font-size:15.5px;margin:0 0 3px;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+  .stars{font-family:var(--mono);font-size:12px;letter-spacing:.5px;color:var(--signal)}
+  .stars.s2{color:var(--ink-soft)}
+  .stars.s1{color:var(--ink-faint)}
+  .lead{
+    font-family:var(--display);font-size:9.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+    background:var(--caution-bg);color:var(--caution);padding:2px 6px;border-radius:2px;white-space:nowrap
+  }
+  .cal-body p{margin:0;font-size:14.5px;color:var(--ink-soft)}
+  .cal-row.major{background:linear-gradient(90deg,color-mix(in srgb,var(--signal) 7%,transparent),transparent 65%);
+    margin:0 -12px;padding-left:12px;padding-right:12px;border-radius:2px}
+
+  /* ---------- footer blocks ---------- */
+  .gap{
+    background:var(--surface-sunk);border:1px solid var(--rule);border-radius:3px;
+    padding:16px 18px;margin-top:24px
+  }
+  .gap h4{
+    font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;
+    color:var(--ink-faint);margin:0 0 8px
+  }
+  .gap p{margin:0 0 8px;font-size:14.5px;color:var(--ink-soft)}
+  .gap p:last-child{margin-bottom:0}
+
+  .srcs{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:11.5px;margin-top:4px}
+  .srcs th{text-align:left;color:var(--ink-faint);font-weight:600;padding:0 10px 6px 0}
+  .srcs td{padding:4px 10px 4px 0;border-top:1px solid var(--rule-soft);vertical-align:top;word-break:break-all}
+  .srcs .ok{color:var(--clear)}
+  .srcs .bad{color:var(--risk)}
+
+
+
+  .cal-ideas{list-style:none;margin:7px 0 0;padding:0;display:flex;flex-direction:column;gap:5px}
+  .cal-idea{display:grid;grid-template-columns:16px 1fr;gap:8px;font-size:14px;color:var(--ink);align-items:baseline}
+  .cal-idea .n{font-family:var(--mono);font-size:10.5px;font-weight:600;color:var(--signal)}
+  .cal-idea em{font-style:italic}
+  .cal-why{font-size:14.5px;color:var(--ink-soft);margin:0}
+
+  /* ---------- archive calendar ---------- */
+  .cal{border:1px solid var(--rule);border-radius:3px;background:var(--surface);padding:14px 16px 12px;margin:22px 0 0}
+  .cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+  .cal-title{font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+  .cal-nav{font-family:var(--mono);font-size:15px;line-height:1;background:none;border:1px solid var(--rule);color:var(--ink-soft);
+           border-radius:2px;width:24px;height:24px;cursor:pointer;padding:0}
+  .cal-nav:hover:not(:disabled){border-color:var(--signal);color:var(--signal)}
+  .cal-nav:disabled{opacity:.3;cursor:default}
+  .cal-nav:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+  .cal-dow{font-family:var(--mono);font-size:9.5px;color:var(--ink-faint);text-align:center;padding-bottom:4px}
+  .cal-cell{font-family:var(--mono);font-size:11.5px;font-variant-numeric:tabular-nums;text-align:center;
+            padding:5px 0;border-radius:2px;color:var(--ink-faint);text-decoration:none;border-bottom:0}
+  .cal-cell.out{visibility:hidden}
+  a.cal-cell.has{color:var(--signal);font-weight:600;background:color-mix(in srgb,var(--signal) 10%,transparent)}
+  a.cal-cell.has:hover{background:var(--signal);color:var(--surface)}
+  .cal-cell.here{outline:1px solid var(--signal);outline-offset:-1px}
+  .cal-cell:focus-visible{outline:2px solid var(--signal);outline-offset:1px}
+  .cal-all{display:block;margin-top:10px;font-family:var(--mono);font-size:11px;color:var(--ink-faint);
+           text-decoration:none;border-bottom:0}
+  .cal-all:hover{color:var(--signal)}
+
+  nav.cal{position:sticky;top:0;z-index:20;box-shadow:0 8px 16px -6px rgba(0,0,0,.25)}
+  .cal-cell.weekend{color:var(--risk)}
+  .cal-cell.holiday{color:var(--risk)!important;font-weight:700}
+  .cal-cell.ev1,.cal-cell.ev2,.cal-cell.ev3{position:relative}
+  .cal-cell.ev1::after,.cal-cell.ev2::after,.cal-cell.ev3::after{
+    content:"★";position:absolute;bottom:1px;right:1px;font-size:6px;line-height:1;color:var(--signal)
+  }
+  .cal-cell.ev2::after{content:"★★"}
+  .cal-cell.ev3::after{content:"★★★";font-size:5px}
+  .cal-legend{display:flex;flex-wrap:wrap;gap:5px 12px;margin:10px 0 0;font-family:var(--mono);font-size:10px;color:var(--ink-faint)}
+  .cal-legend .lg{display:flex;align-items:center;gap:4px}
+  .cal-legend .lg.holiday::before,.cal-legend .lg.weekend::before{content:"";width:7px;height:7px;border-radius:2px;display:inline-block}
+  .cal-legend .lg.holiday::before{background:var(--risk)}
+  .cal-legend .lg.weekend::before{background:color-mix(in srgb,var(--risk) 55%,transparent)}
+
+
+  /* ---------- platform cards ---------- */
+  .tt-list{list-style:none;margin:10px 0 12px;padding:0}
+  .tt{display:grid;grid-template-columns:22px 28px 1fr auto;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--rule-soft)}
+  .tt .rk{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--signal);text-align:right}
+  .tt .av{width:28px;height:28px;border-radius:50%;object-fit:cover;background:var(--surface-sunk);display:block}
+  .tt-main{min-width:0;display:flex;flex-direction:column}
+  .tt-main a{font-family:var(--display);font-weight:600;font-size:15px;border-bottom:0;align-self:flex-start}
+  .tt-meta{font-family:var(--mono);font-size:11px;color:var(--ink-faint);overflow-wrap:anywhere}
+  .tt-trend{font-family:var(--mono);font-size:11px;display:flex;align-items:center;gap:4px}
+  .tt-trend.up{color:var(--clear)} .tt-trend.down{color:var(--risk)}
+  .ig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin:10px 0 12px}
+  .ig-grid.top{grid-template-columns:repeat(2,minmax(0,180px))}
+  .ig{margin:0;min-width:0}
+  .ig-cover{position:relative;display:block;aspect-ratio:9/16;background:var(--surface-sunk);border:1px solid var(--rule);border-radius:3px;overflow:hidden}
+  .ig-cover img{width:100%;height:100%;object-fit:cover;display:block}
+  .ig .play{position:absolute;right:6px;bottom:6px;font-size:10px;color:#fff;background:rgba(0,0,0,.55);border-radius:2px;padding:1px 5px}
+  .ig figcaption{margin-top:4px;font-size:12px;line-height:1.35;color:var(--ink-soft)}
+  .ig-meta{display:block;font-family:var(--mono);font-size:10.5px;color:var(--ink-faint);overflow-wrap:anywhere}
+  .ig-meta b{color:var(--signal)} .ig-meta a{border-bottom:0}
+  details.more{margin:0 0 12px}
+  details.more summary{cursor:pointer;font-family:var(--mono);font-size:11.5px;color:var(--signal);list-style:none;display:inline-block;padding:4px 10px;border:1px solid var(--rule);border-radius:2px}
+  details.more summary::-webkit-details-marker{display:none}
+  details.more[open] summary{margin-bottom:4px}
+  details.more summary:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+
+  /* ---------- client brands ---------- */
+  details.brand-fit{margin:8px 0 0}
+  details.brand-fit summary{cursor:pointer;font-family:var(--mono);font-size:11px;color:var(--pine);list-style:none;display:inline-flex;flex-wrap:wrap;gap:4px 8px;align-items:center;padding:3px 9px;border:1px solid var(--rule);border-radius:2px;background:var(--surface)}
+  details.brand-fit summary::-webkit-details-marker{display:none}
+  details.brand-fit summary::before{content:"\25B8";color:var(--ink-faint)}
+  details.brand-fit[open] summary::before{content:"\25BE"}
+  details.brand-fit summary:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+  .brand-ideas{list-style:none;margin:7px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+  .brand-idea{display:grid;grid-template-columns:auto 1fr;gap:9px;font-size:14px;color:var(--ink);align-items:baseline}
+  .brand-idea em{font-style:italic}
+  .chip{font-family:var(--display);font-size:9.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;
+        padding:2px 6px;border-radius:2px;background:color-mix(in srgb,var(--pine) 12%,transparent);color:var(--pine)}
+  .brand-flag{margin:8px 0 0;font-size:14px;color:var(--caution);display:grid;grid-template-columns:auto 1fr;gap:9px;align-items:baseline}
+  .brand-flag .chip{background:var(--caution-bg);color:var(--caution)}
+
+  @media (max-width:620px){
+    .wrap{padding:0 18px 56px}
+    .cal-row{grid-template-columns:72px 36px 1fr;gap:10px}
+    .prio-row{flex-direction:column;gap:5px}
+    .prio-tag{flex:none;padding-top:0}
+    .trend dl{grid-template-columns:1fr;gap:2px 0}
+    .trend dt{padding-top:9px}
+    .cal-body .brand-idea{grid-template-columns:1fr;gap:2px}
+    .cal-body .brand-idea .chip{justify-self:start}
+  }
+  html{scroll-behavior:smooth}
+  .cal-row{scroll-margin-top:320px}
+  .cal-row:target{background:color-mix(in srgb,var(--signal) 8%,transparent);margin:0 -12px;padding-left:12px;padding-right:12px;border-radius:2px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+  .nav{font-family:var(--mono);font-size:11.5px;display:flex;gap:14px;padding:14px 0 0;color:var(--ink-faint)}
+  .nav a{border-bottom:0} .nav a:hover{color:var(--signal)}
+</style>
+</head>
+
+<body>
+<div class="wrap"><nav class="nav"><a href="">today</a><span>/</span><a href="./">archive</a></nav></div>
+<div class="wrap">
+  <div class="wrap">
+
+  <header class="masthead">
+    <p class="org">TMRW Tech · Social</p>
+    <h1>Singapore Trend Wire</h1>
+    <div class="dateline">
+      <span>SUN 6 DEC 2026</span>
+      <span class="sep">/</span>
+      <span>MARKET: SG</span>
+      <span class="sep">/</span>
+      <span>COMPILED 08:22 SGT</span>
+    </div>
+  </header>
+
+  <div class="counters">
+    <div class="counter hot"><span class="n">7</span><span class="k">Live trends</span></div>
+    <div class="counter no"><span class="n">13</span><span class="k">No-go</span></div>
+    <div class="counter"><span class="n">12</span><span class="k">Calendar / 30d</span></div>
+    <div class="counter"><span class="n">11</span><span class="k">Days to BTS</span></div>
+  </div>
+<!--CAL--><nav class="cal" aria-label="Brief archive calendar"><div class="cal-head"><button class="cal-nav" data-step="-1" aria-label="Earlier month">&#8249;</button><span class="cal-title">December 2026</span><button class="cal-nav" data-step="1" aria-label="Later month">&#8250;</button></div><div class="cal-month" data-i="0" hidden><div class="cal-grid"><span class="cal-dow">M</span><span class="cal-dow">T</span><span class="cal-dow">W</span><span class="cal-dow">T</span><span class="cal-dow">F</span><span class="cal-dow">S</span><span class="cal-dow">S</span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell">1</span><span class="cal-cell weekend">2</span><span class="cal-cell weekend">3</span><a class="cal-cell ev2" href="#ev-2027-01-04" title="Term 1 starts">4</a><span class="cal-cell">5</span><span class="cal-cell">6</span><span class="cal-cell">7</span><span class="cal-cell">8</span><span class="cal-cell weekend">9</span><span class="cal-cell weekend">10</span><span class="cal-cell">11</span><span class="cal-cell">12</span><span class="cal-cell">13</span><span class="cal-cell">14</span><span class="cal-cell">15</span><span class="cal-cell weekend">16</span><span class="cal-cell weekend">17</span><span class="cal-cell">18</span><span class="cal-cell">19</span><span class="cal-cell">20</span><span class="cal-cell">21</span><span class="cal-cell">22</span><span class="cal-cell weekend">23</span><span class="cal-cell weekend">24</span><span class="cal-cell">25</span><span class="cal-cell">26</span><span class="cal-cell">27</span><span class="cal-cell">28</span><span class="cal-cell">29</span><span class="cal-cell weekend">30</span><span class="cal-cell weekend">31</span></div><div class="cal-label" hidden>January 2027</div></div><div class="cal-month" data-i="1"><div class="cal-grid"><span class="cal-dow">M</span><span class="cal-dow">T</span><span class="cal-dow">W</span><span class="cal-dow">T</span><span class="cal-dow">F</span><span class="cal-dow">S</span><span class="cal-dow">S</span><span class="cal-cell out"></span><a class="cal-cell has" href="../archive/2026-12-01.html" title="BTS’s voided tickets go back on sale at noon, and a thread missing Orchard’s old Christmas windows names The Centrepoint. UOB and Dunkin’ take the sale; Centrepoint and ORBA the windows; Hougang Mall the LRT names.">1</a><a class="cal-cell has" href="../archive/2026-12-02.html" title="SMRT drops its stand-on-both-sides escalator trial, and MSS calls a wet fortnight mid-holidays. HYROX, MINI and OSIM take the escalator; the three malls the rain; IKEA the high-rise chickens; Samsung Jewel’s light show.">2</a><a class="cal-cell has" href="../archive/2026-12-03.html" title="The RTS Link’s first look leads clean SG TikTok, and malls across town compete on free fake snow. BMW takes the RTS; Samsung the K-drama deal; IKEA the Marsiling tunnels; the three malls the snow; UOB one scam line.">3</a><a class="cal-cell has" href="../archive/2026-12-04.html" title="An hour-long marathon race-pack queue leads clean SG TikTok, and families cheering a 24km route march lead clean Instagram. HYROX, OSIM and Dunkin’ take the queue; AIA and OSIM the march; IKEA the 60-year-old flats; UOB stays out.">4</a><a class="cal-cell weekend has" href="../archive/2026-12-05.html" title="A BTS month leads clean SG TikTok, and a Singaporean’s Fukuoka retirement leads clean Instagram. Samsung takes BTS and IShowSpeed; IKEA the cat and the Punggol keys; OSIM the career-break thread; UOB stays out.">5</a><a class="cal-cell here weekend ev3 has" href="../archive/2026-12-06.html" title="A “meant to be terrifying” dance leads clean SG TikTok, and Japan-trip habits lead clean Instagram. MINI takes the dance; UOB the trading-card receipts; UOB, BMW and MINI sit out the bank outage and the Xpeng complaint.">6</a><span class="cal-cell">7</span><span class="cal-cell">8</span><span class="cal-cell">9</span><span class="cal-cell">10</span><span class="cal-cell">11</span><span class="cal-cell weekend">12</span><a class="cal-cell weekend ev1" href="#ev-2026-12-13" title="Doulos Hope’s last day at VivoCity">13</a><span class="cal-cell">14</span><span class="cal-cell">15</span><span class="cal-cell">16</span><a class="cal-cell ev3" href="#ev-2026-12-17" title="BTS in Singapore">17</a><span class="cal-cell">18</span><span class="cal-cell weekend">19</span><a class="cal-cell weekend ev2" href="#ev-2026-12-20" title="IKEA Vinterland’s last day, Tampines">20</a><a class="cal-cell ev2" href="#ev-2026-12-21" title="PEANUTS pop-up reaches Hougang Mall">21</a><span class="cal-cell">22</span><a class="cal-cell ev1" href="#ev-2026-12-23" title="PACX Nights, Bayfront">23</a><a class="cal-cell ev3" href="#ev-2026-12-24" title="Orchard’s Christmas Eve street party">24</a><a class="cal-cell holiday ev3" href="#ev-2026-12-25" title="Christmas Day — Christmas Day">25</a><a class="cal-cell weekend ev2" href="#ev-2026-12-26" title="TEL5 and DTL3e open">26</a><a class="cal-cell weekend ev1" href="#ev-2026-12-27" title="Nintendo pop-up’s last day, VivoCity">27</a><span class="cal-cell">28</span><span class="cal-cell">29</span><span class="cal-cell">30</span><a class="cal-cell ev3" href="#ev-2026-12-31" title="New Year’s Eve at Marina Bay">31</a><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span></div><div class="cal-label" hidden>December 2026</div></div><div class="cal-month" data-i="2" hidden><div class="cal-grid"><span class="cal-dow">M</span><span class="cal-dow">T</span><span class="cal-dow">W</span><span class="cal-dow">T</span><span class="cal-dow">F</span><span class="cal-dow">S</span><span class="cal-dow">S</span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span><a class="cal-cell weekend has" href="../archive/2026-11-01.html" title="Woodgrove’s trick-or-treat street party is No. 2 on today’s SG TikToks at 261.5K views — estate pride is today’s post. Dunkin’ and Tiong Bahru Plaza post before lunch, no shoot.">1</a><a class="cal-cell has" href="../archive/2026-11-02.html" title="From today, police calls come from one number, 6000 0999, with a gov.sg SMS — the most useful post of the day. UOB posts one card before lunch, no shoot.">2</a><a class="cal-cell has" href="../archive/2026-11-03.html" title="“Is this Singapore?” — a French thriller called Singapura, partly shot in Thailand, leads both SG feeds. ORBA and the malls post the real thing before lunch, no shoot.">3</a><a class="cal-cell has" href="../archive/2026-11-04.html" title="All 27 starter Pokémon parade through Jewel on 7–8 Nov — No. 1 on SG TikTok at 130.6K views. Samsung posts a shooting tip before lunch, no shoot.">4</a><a class="cal-cell has" href="../archive/2026-11-05.html" title="AntiScam Pango, GovTech and Google DeepMind’s on-phone scam checker, opened in beta yesterday and is on Google’s SG trending list. UOB posts the check-the-publisher card before lunch, no shoot.">5</a><a class="cal-cell has" href="../archive/2026-11-06.html" title="The haze subsidy switches off on 12 Nov, with NEA expecting a low chance of haze for the rest of the year. HYROX, AUFF and IKEA post the outdoors-again line before lunch, no shoot.">6</a><a class="cal-cell weekend has" href="../archive/2026-11-07.html" title="“Stand on both sides” signs at City Hall MRT are No. 1 on SG TikTok and past 1M views on Instagram. HYROX and The Centrepoint post the escalator line before lunch, no shoot.">7</a><a class="cal-cell holiday has" href="../archive/2026-11-08.html" title="Deepavali — An Ang Mo Kio shop selling iced gems for a grandmother is at 117K views on SG Instagram. Tiong Bahru Plaza and Hougang Mall post their provision-shop lines today, no shoot; Deepavali gets a plain greeting only.">8</a><a class="cal-cell holiday has" href="../archive/2026-11-09.html" title="Deepavali (in lieu) — Biscuit King on Upper Thomson closes on 31 Jan after more than 40 years. IKEA posts the biscuit-tin line today and AIA posts the SCDF fridge-door card. Neither needs a shoot.">9</a><a class="cal-cell has" href="../archive/2026-11-10.html" title="Brazil’s football squad has landed for the Kallang friendlies and leads both SG feeds, 132.3K views on TikTok and 534.7K on Instagram. HYROX and Samsung post before lunch, and nobody names a player. UOB posts the polyclinic-scam card.">10</a><a class="cal-cell has" href="../archive/2026-11-11.html" title="The escalator debate is back for round two, 225.5K views on Mothership’s Reel, and riders still keep left. IKEA and MINI post into the habit, not the operator. UOB runs the 11.11 scam check before tonight’s BTO and checkout deadlines.">11</a><a class="cal-cell has" href="../archive/2026-11-12.html" title="A 90-year-old who still knocks on lonely neighbours’ doors tops SG TikTok at 245.5K views and is No. 3 on Instagram at 471.2K. The right move is one card that sends people to their own neighbours, with no logo. Katong gets a diagonal crossing on Monday, and Samsung’s only line there is phone-down.">12</a><a class="cal-cell has" href="../archive/2026-11-13.html" title="A cream-filled fried sando at ION Orchard is No. 2 on SG Instagram at 250.9K views. Dunkin’ answers it today without naming anyone. UOB posts the AI-agent OTP card, and ORBA welcomes Landmark Orchard.">13</a><a class="cal-cell weekend has" href="../archive/2026-11-14.html" title="14,000 Lions fans singing after a 1–4 loss is No. 2 on SG Instagram at 148K views. Brands stay off it. Samsung posts the zoomed-seat line, IKEA answers the confusing-mall clip, and UOB backs ChildAid without a pitch.">14</a><a class="cal-cell weekend has" href="../archive/2026-11-15.html" title="Japan’s 3–2 stoppage-time win over Brazil at Kallang leads both platforms: 215K views at No. 1 on SG TikTok, 200K for the fans’ Reel on Instagram. Samsung and Dunkin’ post into the crowd, never the players or the red cards.">15</a><a class="cal-cell has" href="../archive/2026-11-16.html" title="A 20-year-old who hates walking finished his last MRT line, 76km overnight: 112K views on SG Instagram. HYROX, OSIM and AUFF take it; Dunkin’ answers the tear-and-win TikTok without naming anyone.">16</a><a class="cal-cell has" href="../archive/2026-11-17.html" title="Orchard switches on at 7pm tonight, and Katong learned to cross diagonally: 57.6K views on SG TikTok. ORBA, Centrepoint and Samsung take the lights; UOB takes the forgotten CashCard.">17</a><a class="cal-cell has" href="../archive/2026-11-18.html" title="Singapore lost 7–0 to Brazil and won the clip: an Arsenal defender’s moment with a Lions forward tops SG TikTok and Instagram. HYROX takes the finish line, Samsung the stadium queue, BMW and MINI tonight’s COE.">18</a><a class="cal-cell has" href="../archive/2026-11-19.html" title="Marina Bay’s ERP gantry came down in four hours after 28 years: No. 1 on SG TikTok at 215K, 818K on Instagram. BMW and MINI take the empty sky; Dunkin’ answers two rival-food moments without naming anyone.">19</a><a class="cal-cell has" href="../archive/2026-11-20.html" title="527 MRT escalators go under refurbishment from 17 Dec, and the countdown lists are out. AUFF and AIA take the stairs; Hougang Mall, ORBA and Samsung take New Year’s Eve.">20</a><a class="cal-cell weekend has" href="../archive/2026-11-21.html" title="Ang Mo Kio’s old cinema reopened as a library yesterday, 228K views on SG Instagram, and Sentosa’s free morning cable car starts today. IKEA takes the shelves; Dunkin’ takes the 8.45am queue.">21</a><a class="cal-cell weekend has" href="../archive/2026-11-22.html" title="A 24-hour coffeeshop that switches its fans off at 11pm, and a 25-year-old whose five days’ leave for GTA 6 split his office. Dunkin’ and IKEA take the late night; Samsung, Dunkin’ and OSIM take the leave.">22</a><a class="cal-cell has" href="../archive/2026-11-23.html" title="A Belgian composer took the Golden Horse stage in Mandarin, Anthony Chen brought his mum, and an actress recreated her 30-year-old wedding photos. Samsung, OSIM and Tiong Bahru take the awards night; IKEA and MINI take the photo; OSIM and Dunkin’ take PSLE eve.">23</a><a class="cal-cell has" href="../archive/2026-11-24.html" title="#rainplease is No. 1 on SG TikTok at 218.7K views, and thundery showers are forecast through tonight’s supermoon. Samsung, IKEA and Hougang Mall take the rain; Tiong Bahru Plaza takes its old cinema; UOB takes the FairPrice scam calls.">24</a><a class="cal-cell has" href="../archive/2026-11-25.html" title="BTS play four sold-out National Stadium nights in December, and the city goes Ari Red from 1 Dec. Samsung takes the fans without tickets and UOB the resale scams; IKEA takes the Tengah supper row, never the rider.">25</a><a class="cal-cell has" href="../archive/2026-11-26.html" title="A football legend’s surprise visit to Bedok South Secondary is the top clean SG TikTok at 106.4K views, and a Tampines BTO couple’s “No regrets” hits 104.9K on Instagram. HYROX takes the school pitch before Saturday’s Youngstars; IKEA takes the BTO; Dunkin’ and OSIM take “forwarding this to my boss”.">26</a><a class="cal-cell has" href="../archive/2026-11-27.html" title="A first date who took the sofa seat is the clean SG TikTok of the day, and a shoemaker who came home leads clean SG Instagram. IKEA and OSIM take the sofa seat; Samsung and Tiong Bahru take a K-pop star’s food show; Dunkin’ and IKEA take the 19.8°C morning; HYROX runs to Sunday.">27</a><a class="cal-cell weekend has" href="../archive/2026-11-28.html" title="A HYROX finisher’s “we did it” and the front seat of a double-decker lead clean SG Instagram. AIA, AUFF and OSIM take the finish; Hougang Mall, Tiong Bahru and Samsung take the top deck; BMW, MINI and Samsung take the 1 Dec phone rule.">28</a><a class="cal-cell weekend has" href="../archive/2026-11-29.html" title="Sunday’s showers and a reading corner lead clean SG Instagram; Midview City is the day out. Centrepoint, Tiong Bahru and Hougang Mall take the rain; IKEA the picture books; MINI and Samsung Midview City.">29</a><a class="cal-cell has" href="../archive/2026-11-30.html" title="A Singapore fan’s 4-0 trip to Old Trafford tops clean SG TikTok; BTS cable-car queues and Jisoo’s popcorn lead the rest. OSIM and Dunkin’ take the fan; Samsung the cable car; Dunkin’ the popcorn; IKEA the Ubin chairs.">30</a><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span></div><div class="cal-label" hidden>November 2026</div></div><div class="cal-month" data-i="3" hidden><div class="cal-grid"><span class="cal-dow">M</span><span class="cal-dow">T</span><span class="cal-dow">W</span><span class="cal-dow">T</span><span class="cal-dow">F</span><span class="cal-dow">S</span><span class="cal-dow">S</span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span><a class="cal-cell has" href="../archive/2026-10-01.html" title="PSLE is over — the last written papers sat yesterday and Children&#x27;s Day is tomorrow. One post for P6 families before lunch, no shoot.">1</a><a class="cal-cell has" href="../archive/2026-10-02.html" title="Two in three SG workers feel “always-on” — JobStreet’s study landed yesterday, and today is a Friday. One clock-out post before 6pm, no shoot.">2</a><a class="cal-cell weekend has" href="../archive/2026-10-03.html" title="The Weeknd plays his second National Stadium night tonight — night one topped SG’s Google entertainment searches. One morning-after post ready for Sunday, no shoot.">3</a><a class="cal-cell weekend has" href="../archive/2026-10-04.html" title="Six in ten Singaporeans skip strength training — the national health surveys say 87.3% move enough but only 37.6% lift. One fitness post before lunch, no shoot.">4</a><a class="cal-cell has" href="../archive/2026-10-05.html" title="Nine Asian Games silvers, a national record — and the comments are only counting golds. One post for the silver side before lunch, no shoot.">5</a><a class="cal-cell has" href="../archive/2026-10-06.html" title="F1 race week starts today — buses skip Esplanade Bridge from this morning and Padang roads close at midnight. One “how to get round it” post before the evening commute, no shoot.">6</a><a class="cal-cell has" href="../archive/2026-10-07.html" title="A Van Gogh void deck in MacPherson is going round again — and the comments want one under every block. One heartland-pride post before lunch, no shoot.">7</a><a class="cal-cell has" href="../archive/2026-10-08.html" title="Haze is forecast unhealthy right into race weekend — the west hit 161 at 6am. Re-read every F1 post for outdoor cheer, then one indoor-plans post before lunch, no shoot.">8</a><a class="cal-cell has" href="../archive/2026-10-09.html" title="F1 opens under unhealthy air — central Singapore’s 24-hour PSI was 166 at 8am, with first practice at 4.30pm. Every race post today goes out indoors-first, before lunch, no shoot.">9</a><a class="cal-cell weekend has" href="../archive/2026-10-10.html" title="World Mental Health Day lands in the season’s worst air — central Singapore’s 24-hour PSI was 175 at 8am, and the Sprint starts at 5pm. One check-in post before lunch, indoors, no shoot.">10</a><a class="cal-cell weekend has" href="../archive/2026-10-11.html" title="Race night, with the air a little kinder — central Singapore’s 24-hour PSI was 152 at 8am, down from 175 yesterday, and lights out is 8pm. One race-night post before 6pm, indoors-first, no shoot.">11</a><a class="cal-cell has" href="../archive/2026-10-12.html" title="The morning after the race, still under haze — #f1 and #singaporegp are No. 1 and No. 2 on TikTok SG, central Singapore’s 24-hour PSI was 146 at 8am, and HPB has cancelled today’s outdoor sessions. One race-recap post before noon, indoors, no shoot.">12</a><a class="cal-cell has" href="../archive/2026-10-13.html" title="The haze has stopped Singapore’s runners — central Singapore’s 24-hour PSI was 168 at 8am, up from 146 yesterday, and run clubs keep cancelling. One indoor-training post before lunch, no shoot.">13</a><a class="cal-cell has" href="../archive/2026-10-14.html" title="“Same guy, same face, different background” — a Redditor’s Europe-photo dating experiment is the light story in a heavy week. One before-and-after post before lunch, no shoot.">14</a><a class="cal-cell has" href="../archive/2026-10-15.html" title="“Now got butter police?” — a kaya-toast scolding has Singapore defending how strangers eat breakfast, the one light story on a Very Unhealthy morning. One how-I-eat-it post before lunch, no shoot.">15</a><a class="cal-cell has" href="../archive/2026-10-16.html" title="The skyline went missing — central Singapore’s 24-hour PSI was 226 at 8am, and the feeds are full of before-and-after photos. One N95-collection card before lunch, no shoot.">16</a><a class="cal-cell weekend has" href="../archive/2026-10-17.html" title="BIGBANG plays the National Stadium tonight under a haze plan — plastic bottles only, and the show stops only above PSI 300 (central was 189 at 8am). One fan-utility post before the afternoon, no shoot.">17</a><a class="cal-cell weekend has" href="../archive/2026-10-18.html" title="iPhone Duo pre-orders were fully reserved at Singtel by 5.30am — a day after opening. Samsung’s no-names reply and Maersk Air’s LinkedIn post go out before shops open on 23 Oct.">18</a><a class="cal-cell has" href="../archive/2026-10-19.html" title="Singapore’s runners have moved into the malls — a 7am lap of an empty Marina Square is going round Instagram, with a weekly Saturday repeat. HYROX, AUFF and OSIM post before Saturday, no shoot.">19</a><a class="cal-cell has" href="../archive/2026-10-20.html" title="Singapore is grading its bosses on the haze — Redditors are trading office arrangements, from free N95s at reception to “five days WFO, thank you boss”, as NEA warns the smoke may return tonight. Dunkin’, IKEA and OSIM post before lunch, no shoot.">20</a><a class="cal-cell has" href="../archive/2026-10-21.html" title="Singapore is first in the world for what its pay buys, and eighth once the hours are counted — a 43.1-hour week against Norway’s 37.5. OSIM and Dunkin’ post into it before lunch, no shoot.">21</a><a class="cal-cell has" href="../archive/2026-10-22.html" title="Hijacked WhatsApp accounts are asking parents for money in their children’s names — 128 cases and S$249,000 since September. UOB posts one call-first card today, no shoot.">22</a><a class="cal-cell has" href="../archive/2026-10-23.html" title="A Singaporean dad lost 21kg to keep up with his daughters — and placed fifth in his first bodybuilding show, with another on Saturday. HYROX, AUFF, OSIM and AIA post before the weekend, no shoot.">23</a><a class="cal-cell weekend has" href="../archive/2026-10-24.html" title="The air turned Unhealthy for the weekend — 24-hour PSI 116–144 at 8am, up from 67–90 a day earlier. IKEA, the three malls and HYROX post one stay-in card before 11am, no shoot.">24</a><a class="cal-cell weekend has" href="../archive/2026-10-25.html" title="“Almost 20 hours in my room” — a Redditor’s sleep-and-scroll weekend drew a wave of “same” on a second hazy Sunday. IKEA and OSIM post for the homebodies before noon, no shoot.">25</a><a class="cal-cell has" href="../archive/2026-10-26.html" title="PSI 68–75 at 8am — the first Moderate morning since Friday, after 103–138 on Sunday. IKEA and HYROX post one line before lunch, no shoot, no health claims.">26</a><a class="cal-cell has" href="../archive/2026-10-27.html" title="Who pays for the farewell dinner? A junior’s post on splitting the boss’s bill split the comments. Dunkin’ posts before lunch, no shoot.">27</a><a class="cal-cell has" href="../archive/2026-10-28.html" title="A chill job or a learning job? A 16-year-old’s post-O-level job plan, and her dad’s reply, split r/SGexams. UOB and Hougang Mall post before lunch, no shoot.">28</a><a class="cal-cell has" href="../archive/2026-10-29.html" title="“Are you guys happy?” A first-jobber’s Reddit question drew a thread that settled on “content, not happy”. OSIM and Dunkin’ post before lunch, no shoot.">29</a><a class="cal-cell has" href="../archive/2026-10-30.html" title="Tampines is Singapore’s biggest town, 296,060 residents — SingStat’s count is this week’s heartland-pride post. IKEA and Hougang Mall post before lunch, no shoot.">30</a><a class="cal-cell weekend has" href="../archive/2026-10-31.html" title="Four days of leave buy ten days off over Christmas and New Year — the leave maths is this weekend’s planning post. MINI and OSIM post before lunch, no shoot.">31</a><span class="cal-cell out"></span></div><div class="cal-label" hidden>October 2026</div></div><div class="cal-month" data-i="4" hidden><div class="cal-grid"><span class="cal-dow">M</span><span class="cal-dow">T</span><span class="cal-dow">W</span><span class="cal-dow">T</span><span class="cal-dow">F</span><span class="cal-dow">S</span><span class="cal-dow">S</span><span class="cal-cell out"></span><span class="cal-cell">1</span><a class="cal-cell has" href="../archive/2026-09-02.html" title="The closures post. Emotion is live now, one image and one line, zero risk.">2</a><a class="cal-cell has" href="../archive/2026-09-03.html" title="The haze × school-holiday post. PSI has drifted into unhealthy-for-sensitive-groups territory today, two days before nine days off begin. Publish before any formal advisory lands — after that it reads as opportunism.">3</a><a class="cal-cell has" href="../archive/2026-09-04.html" title="The Teachers&#x27; Day post. Term 3 ends today, no school, and the nine-day break follows — the biggest organic gratitude-and-nostalgia UGC day of the month, live now.">4</a><a class="cal-cell weekend has" href="../archive/2026-09-05.html" title="The haze × holiday-starts-today post. Three regions crossed into unhealthy air overnight and the nine-day school break begins this morning — the indoor-alternative content window is live now, not next week.">5</a><a class="cal-cell weekend has" href="../archive/2026-09-06.html" title="The Community Shield kickoff post. The 2026/27 season opens tonight at Jalan Besar, 7.30pm — one clean same-day watch-party window for F&amp;B and beverage brands.">6</a><a class="cal-cell has" href="../archive/2026-09-07.html" title="The Krakatau disruption post. Anak Krakatau&#x27;s eruption has shut eight Indonesian airports and stranded an estimated 170,000 passengers since Sunday; Singapore Airlines has cancelled multiple SIN–Jakarta flights with more disruption likely today.">7</a><a class="cal-cell has" href="../archive/2026-09-08.html" title="The hot, hazy dry-spell post. NEA is tracking Singapore&#x27;s 24-hour PSI back up into the low-unhealthy range today as the dry spell over the region drags on, with daytime highs also pushing toward 34–35°C through the rest of the week. The indoor-comfort and hydration content window is live now, not a slow-news filler.">8</a><a class="cal-cell has" href="../archive/2026-09-09.html" title="The 9.9 peak day post. Shopee and Lazada&#x27;s 9.9 Super Shopping Day peaks today, the same day $400–$600 in Enhanced Cost-of-Living Special Payments starts landing in PayNow-linked accounts for over 2.4 million citizens. The payout-meets-sale window is live now, not next week.">9</a><a class="cal-cell has" href="../archive/2026-09-10.html" title="The keynote-morning reaction post. Apple&#x27;s &quot;Surprise and Shine&quot; keynote streamed at 1am SGT, revealing the iPhone 18 Pro (from S$1,899) and its first foldable, the iPhone Duo (from S$3,099) — the sticker-shock conversation is happening in Singapore right now, hours old, not next week.">10</a><a class="cal-cell has" href="../archive/2026-09-11.html" title="The pre-order-eve prep post. iPhone 18 Pro and Pro Max pre-orders open at 8pm tomorrow (Sat 12 Sep), capped at two units per customer — trade-in and telco creative needs to be ready before the window opens, not after.">11</a><a class="cal-cell weekend has" href="../archive/2026-09-12.html" title="The pre-order-night post. iPhone 18 Pro and Pro Max pre-orders open at 8pm tonight, still capped at two units per customer — trade-in and accessory creative needs to be live before the window opens, not after.">12</a><a class="cal-cell weekend has" href="../archive/2026-09-13.html" title="The last-day-of-holidays post. The nine-day school holidays end tonight and Term 4 starts tomorrow — the closing window for any &quot;one final thing before Monday&quot; post, alongside a record S$133,009 Cat A COE and the final Toa Payoh #RevUpSG F1 watch party.">13</a><a class="cal-cell has" href="../archive/2026-09-14.html" title="The back-to-Term-4 post. School resumes this morning after the nine-day break, the one clean back-to-routine Monday of the month — post it before lunchtime, not after.">14</a><a class="cal-cell has" href="../archive/2026-09-15.html" title="The haze-is-back post. NEA&#x27;s 7am reading put every region of Singapore in the unhealthy PSI band for the first time this spell — central highest at 153 — with the dry spell set to persist. Indoor-comfort content is live now, not filler.">15</a><a class="cal-cell has" href="../archive/2026-09-16.html" title="The Maxwell-reopens-tomorrow post. It&#x27;s the last day of Maxwell Food Centre&#x27;s scheduled cleaning closure, one of 28 hawker centres cycled through this week — the alternative-stalls window is open today only.">16</a><a class="cal-cell has" href="../archive/2026-09-17.html" title="The act-today post is the moving-fee viral story. A woman quoted $228 to move house was hit with a $1,280 &quot;long pushing distance&quot; surcharge mid-move, for a $1,706 total — a same-day window for any brand that can credibly say its quote is the bill.">17</a><a class="cal-cell has" href="../archive/2026-09-18.html" title="iPhone 18 Pro and Pro Max hit Singapore stores this morning. Queues at Orchard Road, Jewel and Marina Bay Sands are the day&#x27;s cleanest, lowest-risk content — one photo, timestamped, before the crowds thin out by lunch.">18</a><a class="cal-cell weekend has" href="../archive/2026-09-19.html" title="Chinatown&#x27;s Mid-Autumn opening ceremony runs from 6pm tonight at Kreta Ayer Square — a community lantern procession, mooncake-and-tea appreciation and lantern riddles in all four official languages, the first year without the giant lanterns on Eu Tong Sen Street and New Bridge Road.">19</a><a class="cal-cell weekend has" href="../archive/2026-09-20.html" title="Yoga Inc&#x27;s abrupt closure — the studio texted over 30 instructors on Friday night that it can&#x27;t pay September wages, and members with unused class packages have had no response since. A fitness brand can credibly say &quot;bring your receipt, first class is on us&quot; while the story is still raw.">20</a><a class="cal-cell has" href="../archive/2026-09-21.html" title="Singapore Tennis Open opens today at The Kallang — Southeast Asia&#x27;s only WTA 500, with Alexandra Eala, fresh off her first WTA singles title, drawing a first-round bye as No. 3 seed. Tickets from S$8, one of the cleanest, lowest-risk content days of the week.">21</a><a class="cal-cell has" href="../archive/2026-09-22.html" title="Tiffany Teo wins Singapore&#x27;s first gold of the 2026 Asian Games, beating Uzbekistan&#x27;s Khilola Sobirova in overtime in the women&#x27;s 60kg MMA final. A same-day congratulations post, zero risk.">22</a><a class="cal-cell has" href="../archive/2026-09-23.html" title="A Sengkang void-deck &quot;butcher&quot; video is going properly viral. SFA has confirmed to Mothership it&#x27;s investigating a group filmed chopping and reselling wholesale meat at Block 107 Rivervale Walk — a uniquely Singaporean scene, zero shoot required.">23</a><a class="cal-cell has" href="../archive/2026-09-24.html" title="A highly venomous black spitting cobra spotted near Serangoon Gardens has outrun NParks twice. No shoot, no risk — the searches themselves are the joke.">24</a><a class="cal-cell has" href="../archive/2026-09-25.html" title="Mid-Autumn Festival is here — mooncake and lantern content peaks today. Same night, Halloween Horror Nights 14 opens at USS and Singapore&#x27;s FIFA ASEAN Cup opener vs Indonesia kicks off 1pm in Jakarta.">25</a><a class="cal-cell weekend has" href="../archive/2026-09-26.html" title="Shanti Pereira&#x27;s 100m silver at the Asian Games in Aichi-Nagoya — 11.21s, 0.01s off her own national record, and her third individual Asian Games athletics medal. A same-day congratulations post, zero risk, no shoot needed.">26</a><a class="cal-cell weekend has" href="../archive/2026-09-27.html" title="Shanti Pereira races the Asian Games 200m final in Nagoya today, defending the title she won at Hangzhou 2023 — a day after her 100m silver. A same-day watch-and-cheer post, zero risk, no shoot needed.">27</a><a class="cal-cell has" href="../archive/2026-09-28.html" title="Loh Kean Yew plays his Asian Games badminton semi-final today, a day after upsetting world No. 1 Jonatan Christie to clinch Singapore&#x27;s first-ever individual Asian Games badminton medal. A same-day watch-and-cheer post, zero risk, no shoot needed.">28</a><a class="cal-cell has" href="../archive/2026-09-29.html" title="Loh Kean Yew plays Thailand&#x27;s Kunlavut Vitidsarn for the Asian Games badminton gold at 8.30am SGT today, the first Singaporean in an Asian Games badminton final. Pre-write a gold and a silver post; publish the moment it ends. No shoot, zero risk.">29</a><a class="cal-cell has" href="../archive/2026-09-30.html" title="Haze is back: 24-hour PSI is Unhealthy in four of five regions (119 in the west and central at 7am). Publish one indoor-plan post before lunch, caring tone, no shoot.">30</a><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span><span class="cal-cell out"></span></div><div class="cal-label" hidden>September 2026</div></div><p class="cal-legend"><span class="lg holiday">Public holiday</span><span class="lg weekend">Weekend</span><span class="lg">&#9733; calendar item &mdash; tap to jump</span></p><a class="cal-all" href="../archive/">All briefs &#8594;</a>
+<script>
+(function(){
+  var root=document.currentScript.closest('.cal'); if(!root) return;
+  var months=[].slice.call(root.querySelectorAll('.cal-month')),
+      title=root.querySelector('.cal-title'),
+      btns=[].slice.call(root.querySelectorAll('.cal-nav')), i=1;
+  function show(n){
+    if(n<0||n>=months.length) return;
+    months[i].hidden=true; i=n; months[i].hidden=false;
+    title.textContent=months[i].querySelector('.cal-label').textContent;
+    btns[0].disabled=(i>=months.length-1); btns[1].disabled=(i<=0);
+  }
+  btns[0].addEventListener('click',function(){show(i+1);});
+  btns[1].addEventListener('click',function(){show(i-1);});
+})();
+</script></nav><!--/CAL-->
+  <section class="sec">
+    <div class="sec-head"><h2>This week</h2><span class="note">three decisions</span></div>
+    <div class="sec-rule"></div>
+    <div class="prio">
+      <div class="prio-row act"><span class="prio-tag">Act today</span>
+        <p><strong>A “meant to be terrifying” dance leads clean SG TikTok, and Japan-trip habits lead clean Instagram.</strong> MINI takes the dance; UOB the trading-card receipts; UOB, BMW and MINI sit out the bank outage and the Xpeng complaint.</p></div>
+      <div class="prio-row build"><span class="prio-tag">Start building</span>
+        <p><strong>Marathon today; BTS 17–22 Dec; Vinterland ends 20 Dec; Orchard’s street party 24 Dec; countdown at 10.30pm; Term 1 on 4 Jan.</strong></p></div>
+      <div class="prio-row avoid"><span class="prio-tag">Avoid</span>
+        <p><strong>The Ipoh retreat; the StanChart and Instarem outages; the soya-drink cockroach; Jenna Chan; the HDB kitchen crash.</strong></p></div>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="sec-head"><h2>Trending now</h2><span class="note">last 24–48h</span></div>
+    <div class="sec-rule"></div>
+    <article class="trend">
+      <div class="trend-top">
+        <h3>TikTok · SG creators, last 48h</h3>
+        <span class="heat rise">Rising</span>
+      </div>
+      <!--TIKTOK--><ol class="tt-list"><li class="tt"><span class="rk">1</span><img class="av" src="https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/b452c1cfa9422c1b852f1ed0f95a1952~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&amp;refresh_token=bb18d49f&amp;x-expires=1796688000&amp;x-signature=V3IhocVKTqGMDuCq4AZWEqldyyw%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast2b" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@shinmindailynews/video/7715385492614810900" target="_blank" rel="noopener noreferrer">@shinmindailynews</a><span class="tt-meta">106.8K views · 1.3K likes · SG publisher</span><span class="tt-meta">【本地】车撞组屋厨房 女佣惊逃一劫 12月3日下午，一辆电车因打滑失控，冲上组屋底层的厨房，撞出一个大洞。75岁司机一度受困。 屋内的女佣莉…</span></span><span class="tt-trend">38h ago</span></li><li class="tt"><span class="rk">2</span><img class="av" src="https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/5cbe972154c6d3b99a3031461e42ea2e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&amp;refresh_token=32be77d3&amp;x-expires=1796688000&amp;x-signature=9FP7lGExMOeswzbFwyUfjiD0AGU%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=my2" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@mothershipsg/video/7715762511672282420" target="_blank" rel="noopener noreferrer">@mothershipsg</a><span class="tt-meta">85.4K views · 1.8K likes · SG publisher</span><span class="tt-meta">i&#x27;m not built for this🥀💀 The Mothership reader said he has not experie…</span></span><span class="tt-trend">14h ago</span></li></ol><details class="more"><summary>Show 17 more</summary><ol class="tt-list"><li class="tt"><span class="rk">3</span><img class="av" src="https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/b452c1cfa9422c1b852f1ed0f95a1952~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&amp;refresh_token=bb18d49f&amp;x-expires=1796688000&amp;x-signature=V3IhocVKTqGMDuCq4AZWEqldyyw%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast2b" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@shinmindailynews/video/7715750097329474837" target="_blank" rel="noopener noreferrer">@shinmindailynews</a><span class="tt-meta">83.8K views · 1.5K likes · SG publisher</span><span class="tt-meta">【本地】窃贼夜潜洋房 取珠宝现金逃 这起窃案发生在武吉知马附近华登园路私人住宅区的一间洋房，警方于12月4日晚上9时50分接获报案后，派出大…</span></span><span class="tt-trend">14h ago</span></li><li class="tt"><span class="rk">4</span><img class="av" src="https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/80d22c1fe25bcbfe381edb13c1c37c28~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&amp;refresh_token=cfcd05ff&amp;x-expires=1796688000&amp;x-signature=269cheyl%2BScsIiWg0HlvG%2FBivzk%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=my" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@l0ovesarah/video/7715312981856259335" target="_blank" rel="noopener noreferrer">@l0ovesarah</a><span class="tt-meta">83.5K views · 10.1K likes · #sgtiktok</span><span class="tt-meta">meant t b terrifying🧟‍♀️ @𝑪𝒉𝒆𝒓𝒎𝒂𝒏</span></span><span class="tt-trend">43h ago</span></li><li class="tt"><span class="rk">5</span><img class="av" src="https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/5d17635b7c37566e58b0ef6602183e9e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&amp;refresh_token=2591de56&amp;x-expires=1796688000&amp;x-signature=4G1ksqcqRCzCMXMd5BqByx9dVek%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast2b" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@zaobaosg/video/7715430472704068882" target="_blank" rel="noopener noreferrer">@zaobaosg</a><span class="tt-meta">24.6K views · 547 likes · SG publisher</span><span class="tt-meta">黄循财总理12月4日飞抵马来西亚怡保，出席第13届新马领导人非正式峰会。马国首相安华亲自到机场迎接，两人热情相拥，随后共进晚餐。双方将于5日…</span></span><span class="tt-trend">35h ago</span></li><li class="tt"><span class="rk">6</span><img class="av" src="https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/5cbe972154c6d3b99a3031461e42ea2e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&amp;refresh_token=32be77d3&amp;x-expires=1796688000&amp;x-signature=9FP7lGExMOeswzbFwyUfjiD0AGU%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=my2" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@mothershipsg/video/7715714012922596609" target="_blank" rel="noopener noreferrer">@mothershipsg</a><span class="tt-meta">20.8K views · 632 likes · SG publisher</span><span class="tt-meta">Till next time, my friend 👋 PM Wong and Malaysian Prime Minister Anwar…</span></span><span class="tt-trend">17h ago</span></li><li class="tt"><span class="rk">7</span><img class="av" src="https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/257fb6792616aee9db9c701ac918b50f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&amp;refresh_token=da5f5a7b&amp;x-expires=1796688000&amp;x-signature=HXxj4zWC%2Fp2uLL3IDl9aDje3%2FQ4%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast8" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@straitstimes/video/7715714032677932296" target="_blank" rel="noopener noreferrer">@straitstimes</a><span class="tt-meta">20.1K views · 921 likes · SG publisher</span><span class="tt-meta">Nothing beats a nice stroll through Ipoh. 🇲🇾 PM Lawrence Wong took sel…</span></span><span class="tt-trend">17h ago</span></li><li class="tt"><span class="rk">8</span><img class="av" src="https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/b452c1cfa9422c1b852f1ed0f95a1952~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&amp;refresh_token=bb18d49f&amp;x-expires=1796688000&amp;x-signature=V3IhocVKTqGMDuCq4AZWEqldyyw%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast2b" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@shinmindailynews/video/7715773328039988488" target="_blank" rel="noopener noreferrer">@shinmindailynews</a><span class="tt-meta">9.2K views · 127 likes · SG publisher</span><span class="tt-meta">【本地】BCRS退费制再传出问题! 记者实测却成功 BCRS问题百出！有民众申诉，两次购买气泡水的空瓶都无法通过回收，怀疑产品空瓶净重与系统…</span></span><span class="tt-trend">13h ago</span></li><li class="tt"><span class="rk">9</span><img class="av" src="https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/a21e71bc1e665565ec915ed0a8824aca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&amp;refresh_token=e2e6cf89&amp;x-expires=1796688000&amp;x-signature=PhxWRdpyHxgLVh22Yq17n2fWZl8%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=my" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@v3lzzzzz/video/7715379258243206418" target="_blank" rel="noopener noreferrer">@v3lzzzzz</a><span class="tt-meta">8.1K views · 814 likes · #sgtiktok</span><span class="tt-meta">@ꨄ</span></span><span class="tt-trend">39h ago</span></li><li class="tt"><span class="rk">10</span><img class="av" src="https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/5d17635b7c37566e58b0ef6602183e9e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&amp;refresh_token=2591de56&amp;x-expires=1796688000&amp;x-signature=4G1ksqcqRCzCMXMd5BqByx9dVek%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast2b" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@zaobaosg/video/7715785698569112852" target="_blank" rel="noopener noreferrer">@zaobaosg</a><span class="tt-meta">7.5K views · 175 likes · SG publisher</span><span class="tt-meta">圣淘沙变”BTS痛岛“，打卡攻略在这里！ 配合新加坡旅游局与韩国天团防弹少年团（BTS）所属经纪公司HYBE合作的全城大型粉丝体验活动 “B…</span></span><span class="tt-trend">12h ago</span></li><li class="tt"><span class="rk">11</span><img class="av" src="https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/5cbe972154c6d3b99a3031461e42ea2e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&amp;refresh_token=32be77d3&amp;x-expires=1796688000&amp;x-signature=9FP7lGExMOeswzbFwyUfjiD0AGU%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=my2" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@mothershipsg/video/7715723268694494485" target="_blank" rel="noopener noreferrer">@mothershipsg</a><span class="tt-meta">6.1K views · 138 likes · SG publisher</span><span class="tt-meta">Workers&#x27; Party (WP) chief Pritam Singh was listed as a guest speaker a…</span></span><span class="tt-trend">16h ago</span></li><li class="tt"><span class="rk">12</span><img class="av" src="https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/257fb6792616aee9db9c701ac918b50f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&amp;refresh_token=da5f5a7b&amp;x-expires=1796688000&amp;x-signature=HXxj4zWC%2Fp2uLL3IDl9aDje3%2FQ4%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast8" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@straitstimes/video/7715460693885095188" target="_blank" rel="noopener noreferrer">@straitstimes</a><span class="tt-meta">5.7K views · 166 likes · SG publisher</span><span class="tt-meta">💜 ARMYs, ready for some FYA-works? 🎆 A fireworks display set to BTS&#x27; (…</span></span><span class="tt-trend">33h ago</span></li><li class="tt"><span class="rk">13</span><img class="av" src="https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/257fb6792616aee9db9c701ac918b50f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&amp;refresh_token=da5f5a7b&amp;x-expires=1796688000&amp;x-signature=HXxj4zWC%2Fp2uLL3IDl9aDje3%2FQ4%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast8" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@straitstimes/video/7715675916323573012" target="_blank" rel="noopener noreferrer">@straitstimes</a><span class="tt-meta">4.1K views · 115 likes · SG publisher</span><span class="tt-meta">Singapore Airlines and Malaysia Airlines are working to introduce an e…</span></span><span class="tt-trend">20h ago</span></li><li class="tt"><span class="rk">14</span><img class="av" src="https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/257fb6792616aee9db9c701ac918b50f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&amp;refresh_token=da5f5a7b&amp;x-expires=1796688000&amp;x-signature=HXxj4zWC%2Fp2uLL3IDl9aDje3%2FQ4%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast8" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@straitstimes/video/7715669815070887189" target="_blank" rel="noopener noreferrer">@straitstimes</a><span class="tt-meta">3.8K views · 112 likes · SG publisher</span><span class="tt-meta">PM Lawrence Wong said maritime delimitation is a complex process that…</span></span><span class="tt-trend">20h ago</span></li><li class="tt"><span class="rk">15</span><img class="av" src="https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/d01890b13f9042a613a945c80460e719~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&amp;refresh_token=bf7099c5&amp;x-expires=1796688000&amp;x-signature=mYupktu0ezuJXcWsqw8YykDVtdY%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast2b" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@unkn0wn_slayer/video/7715329535453056274" target="_blank" rel="noopener noreferrer">@unkn0wn_slayer</a><span class="tt-meta">3.5K views · 246 likes · #sgtiktok</span><span class="tt-meta"></span></span><span class="tt-trend">42h ago</span></li><li class="tt"><span class="rk">16</span><img class="av" src="https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/257fb6792616aee9db9c701ac918b50f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&amp;refresh_token=da5f5a7b&amp;x-expires=1796688000&amp;x-signature=HXxj4zWC%2Fp2uLL3IDl9aDje3%2FQ4%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast8" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@straitstimes/video/7715701379905359125" target="_blank" rel="noopener noreferrer">@straitstimes</a><span class="tt-meta">2.6K views · 80 likes · SG publisher</span><span class="tt-meta">Singapore and Malaysia should approach outstanding bilateral issues co…</span></span><span class="tt-trend">18h ago</span></li><li class="tt"><span class="rk">17</span><img class="av" src="https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/5d17635b7c37566e58b0ef6602183e9e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&amp;refresh_token=2591de56&amp;x-expires=1796688000&amp;x-signature=4G1ksqcqRCzCMXMd5BqByx9dVek%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast2b" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@zaobaosg/video/7715735404602739988" target="_blank" rel="noopener noreferrer">@zaobaosg</a><span class="tt-meta">2.5K views · 54 likes · SG publisher</span><span class="tt-meta">新加坡和马来西亚经过五年的协商后，就柔佛海峡海域标识达成共识，将一套旧的地理坐标，转换为目前通用的坐标。不过，两国在新加坡海峡仍有涉及南礁的…</span></span><span class="tt-trend">16h ago</span></li><li class="tt"><span class="rk">18</span><img class="av" src="https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/647ecc99f35ff5f155e4529cf8e4ca65~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&amp;refresh_token=06b1e5c1&amp;x-expires=1796688000&amp;x-signature=to7Fivmgr2HBzzCQsAEr8NGOtUs%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast2b" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@yara864509663/video/7715314832504851713" target="_blank" rel="noopener noreferrer">@yara864509663</a><span class="tt-meta">2K views · 142 likes · #新加坡生活</span><span class="tt-meta"></span></span><span class="tt-trend">43h ago</span></li><li class="tt"><span class="rk">19</span><img class="av" src="https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/6c575c1eec4a967a9638d11930186b4d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&amp;refresh_token=5766c6d7&amp;x-expires=1796688000&amp;x-signature=RbywfoWUAp5nyhhP3IWQ0O41ZAw%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=no1a" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="tt-main"><a href="https://www.tiktok.com/@sgag_sg/video/7715354557890481414" target="_blank" rel="noopener noreferrer">@sgag_sg</a><span class="tt-meta">1.6K views · 66 likes · SG creator</span><span class="tt-meta">CAST YOUR VOTE‼️ but also remember to log all your meals on the Health…</span></span><span class="tt-trend">39h ago</span></li></ol></details><!--/TIKTOK-->
+      <dl>
+        <dt>What</dt>
+        <dd>@l0ovesarah’s dance captioned “meant t b terrifying”, No. 4 of today’s SG TikToks at 83.5K views and 10.1K likes; Nos. 1–3 are No-go.</dd>
+        <dt>Trendjack</dt><dd class="angle"><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Format remix: <em>“Meant to be terrifying.”</em> Your most serious product, shot like a villain, landing cute anyway · viral</span></li></ul></dd>
+        <dt>Our brands</dt><dd><details class="brand-fit"><summary>For our brands (1) <span class="chip">MINI</span></summary><ul class="brand-ideas">
+  <li class="brand-idea"><span class="chip">MINI</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Product punchline: <em>“We practised the angry face. The headlights refused.”</em> One head-on shot, low angle · viral</span></li><li class="cal-idea"><span class="n">2</span><span>Format remix: villain lighting, ominous music, one MINI rolling slowly into frame and parking perfectly · viral</span></li><li class="cal-idea"><span class="n">3</span><span>Insider observation: <em>“Nobody has ever been intimidated in a carpark by a MINI. Everyone has said ‘so cute’.”</em> · award</span></li><li class="cal-idea"><span class="n">4</span><span>Collab: owners post their MINI’s “scariest” angle; reshare the least scary · viral ⚠ review: owner consent; no plates</span></li></ul></span></li>
+</ul></details></dd>
+        <dt>Source</dt>
+        <dd class="src">TikTok · <a href="https://www.tiktok.com/@l0ovesarah/video/7715312981856259335" target="_blank" rel="noopener noreferrer">@l0ovesarah</a> (4 Dec)</dd>
+      </dl>
+    </article>
+    <article class="trend">
+      <div class="trend-top">
+        <h3>TikTok · No. 2 slot · The bottle the machine won’t take</h3>
+        <span class="heat rise">Rising</span>
+      </div>
+      
+      <dl>
+        <dt>What</dt>
+        <dd>Shin Min’s clip of a shopper whose empty sparkling-water bottles were twice rejected by BCRS return machines, No. 8 of today’s SG TikToks at 9.2K views.</dd>
+        <dt>Trendjack</dt><dd class="angle"><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Into the reaction: <em>“The bottle is empty. The machine has trust issues.”</em> · viral ⚠ review: about the bottle, never the scheme or its operator</span></li></ul></dd>
+        <dt>Source</dt>
+        <dd class="src">TikTok · <a href="https://www.tiktok.com/@shinmindailynews/video/7715773328039988488" target="_blank" rel="noopener noreferrer">@shinmindailynews</a> (5 Dec)</dd>
+      </dl>
+    </article>
+    <article class="trend">
+      <div class="trend-top">
+        <h3>Instagram · SG creators, last 48h</h3>
+        <span class="heat rise">Rising</span>
+      </div>
+      <!--IG--><div class="ig-grid top"><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DghQwzuPi7v/" target="_blank" rel="noopener noreferrer"><img src="https://scontent-mrs2-3.cdninstagram.com/v/t51.82787-15/939629794_18611089786071647_7166313641658066850_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=111&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NDU4NzY2MzE3MTEzNzI2MzE4NjExMDg5NzgzMDcxNjQ3.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&amp;_nc_ohc=2V4onHivGzsQ7kNvwE-LG4u&amp;_nc_oc=AdpE47PuAgVk6rdv6SDKn6nRpSRcsueE98QKugw7U26ctzJHYGoIoY2WATtX-ej3LsD5GUKHQU5O_VewhVBYZOm-&amp;_nc_zt=23&amp;_nc_ht=scontent-mrs2-3.cdninstagram.com&amp;_nc_gid=rn11F2eLcXYMev6yEw2dkw&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&amp;oh=00_AQVKtL_8KXMfutPf8b4T6gAj93tIFbAbPWJcyw-K0xPlXQ&amp;oe=6B1A9092" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>1</b> <a href="https://www.instagram.com/p/DghQwzuPi7v/" target="_blank" rel="noopener noreferrer">@stompsingapore</a> · 611.3K views · 40h · SG creator</span>S$500k for a freehold bungalow and S$30k for a brand-new Toy…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/Dgj8pmIDlSS/" target="_blank" rel="noopener noreferrer"><img src="https://instagram.fpsr1-1.fna.fbcdn.net/v/t51.82787-15/944426688_18666017800015202_284226547206641680_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTM0MzYzMTUzNTM5NTk4NjE4NjY2MDE3Nzk0MDE1MjAy.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=2AWE1uF_ZKoQ7kNvwHqkXUw&amp;_nc_oc=Adpg9Hs4mjFOqy6cdkroTuF18SHcgH8yG8X9jW2xW6cNf2BcY4I20GsTIdhbWmqRclY&amp;_nc_zt=23&amp;_nc_ht=instagram.fpsr1-1.fna&amp;_nc_gid=0SnaS4g7CnWeluwQvhjfZQ&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQW8EHuyAmf2CZAL_9nmto7xDev47KksfBu_yL6mwxyXcA&amp;oe=6B1A5FE6" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>2</b> <a href="https://www.instagram.com/p/Dgj8pmIDlSS/" target="_blank" rel="noopener noreferrer">@channelnewsasia</a> · 232.5K views · 15h · SG publisher</span>After their leaders&#x27; retreat, time for a stroll, kopi and ch…</figcaption></figure></div><details class="more"><summary>Show 18 more</summary><div class="ig-grid"><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjrI5UnOcq/" target="_blank" rel="noopener noreferrer"><img src="https://instagram.fmcz14-1.fna.fbcdn.net/v/t51.82787-15/944370652_18654341650022639_8889761248927753321_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTI2NjYxNzYxMzczOTgxODE4NjU0MzQxNjQ3MDIyNjM5.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=BRp5DYT2Q0UQ7kNvwFGfBH9&amp;_nc_oc=AdpIlsHVBwFYGf28oMZWWpd8J9Qk_5fnKmQURvM4ZSK1yPQB0jRLrvRdLswFrhJtAE0&amp;_nc_zt=23&amp;_nc_ht=instagram.fmcz14-1.fna&amp;_nc_gid=jTvWGocIIQnYlLkdd8PPng&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQVv1_NRwR_TDjIeXGxNuswOpHE9UxipyVP69Ou7BlLgkw&amp;oe=6B1A6501" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>3</b> <a href="https://www.instagram.com/p/DgjrI5UnOcq/" target="_blank" rel="noopener noreferrer">@mothershipsg</a> · 199.2K views · 17h · SG publisher</span>From dinner in a cave to white coffee in town ☕ Malaysian Pr…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjdXWEBap8/" target="_blank" rel="noopener noreferrer"><img src="https://instagram.fagp3-1.fna.fbcdn.net/v/t51.71878-15/946785265_2513519059441815_4886497524666544825_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=111&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTIwNjAzNzg5NTQyNDYzNjExMzY4OTIwODI1MTA4OTI%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9iIn0%3D&amp;_nc_ohc=e10endnBCQsQ7kNvwEDeCl-&amp;_nc_oc=AdqSPGXxsThgYG9EuhdowHPHsma_HD9ecnhjasyE9P8TkhyY82REP9KdI5amOQiAU-4&amp;_nc_zt=23&amp;_nc_ht=instagram.fagp3-1.fna&amp;_nc_gid=ebwQZKooWk4EFuRykuuiTg&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&amp;oh=00_AQVPs9nuFfPJZj8wVT5kgGuSdtacmJTS9tRLLO8G2D_XYg&amp;oe=6B1A939D" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>4</b> <a href="https://www.instagram.com/p/DgjdXWEBap8/" target="_blank" rel="noopener noreferrer">@sgfollowsall</a> · 170.9K views · 19h · SG creator</span>Who&#x27;s fault? Follow @sgfollowsall.backup for more 🎥 - Shared…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjjFXaARhk/" target="_blank" rel="noopener noreferrer"><img src="https://scontent-cdg6-1.cdninstagram.com/v/t51.82787-15/940920037_18654330328022639_6586521515979656200_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTIzMTE5MDY2NjQ1MTA0NDE4NjU0MzMwMzI1MDIyNjM5.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=-2f__0Vxax8Q7kNvwH-84Mo&amp;_nc_oc=AdrEzrYxzYXn1O-nWpNiFLmRp2dgFHETuN0fLi6vZjgKXhoSt_D3gVCOQPzETGQyjtA_DaijFifGYTmDlATMnQJX&amp;_nc_zt=23&amp;_nc_ht=scontent-cdg6-1.cdninstagram.com&amp;_nc_gid=YA_cZsQ4oc2y7JUC7qEG9w&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQVpFPvG0Uy0O-4oKA92kquNQnIa3P2C19fv84GmMWHgkw&amp;oe=6B1A75B2" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>5</b> <a href="https://www.instagram.com/p/DgjjFXaARhk/" target="_blank" rel="noopener noreferrer">@mothershipsg</a> · 111.6K views · 19h · SG publisher</span>Malaysian Prime Minister Anwar Ibrahim said he expected the…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjQZJOzln_/" target="_blank" rel="noopener noreferrer"><img src="https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/937624257_18431662927147067_779871536893880287_n.jpg?stp=dst-jpg_e15_s640x640_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTE0ODk4Njk1MjAxNDMzNTE4NDMxNjYyOTIxMTQ3MDY3.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFTdm9jREhfb1cifQ%3D%3D&amp;_nc_ohc=Hg4on6UjLD0Q7kNvwG7jq12&amp;_nc_oc=Adrwyp79KdH-i0_2ruThqUL9FVvEoHX_WGRQIOO6hzo7zHoLIg0MIIwKREKslVR8kQY&amp;_nc_ad=z-m&amp;_nc_cid=0&amp;_nc_zt=23&amp;_nc_ht=scontent-ams2-1.cdninstagram.com&amp;_nc_gid=nvolHHifDyzeDrTJTUkcKA&amp;_nc_ss=703ba&amp;_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&amp;oh=00_AQUNH68GBczGCjY482Ut6taltbSl7Ag324PBjaXHJmLE6A&amp;oe=6B1A65B4" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>6</b> <a href="https://www.instagram.com/p/DgjQZJOzln_/" target="_blank" rel="noopener noreferrer">@ghibli_ojisan</a> · 108.3K views · 21h · #sgig</span>Singaporeans, be honest… do you do this even when you’re in…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjeTuLgClb/" target="_blank" rel="noopener noreferrer"><img src="https://scontent-bcn1-1.cdninstagram.com/v/t51.82787-15/944569805_18654319354022639_3334224387399988020_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTIxMDE4Njk1OTMwMDk1NTE4NjU0MzE5MzUxMDIyNjM5.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=szsRRR2ZJMcQ7kNvwFEQ5Rd&amp;_nc_oc=AdpYYYQZQRqgN4KYEbMWZJZGJ0tzqbC0EExWDOSCm9DmE86_OZGMaGoHokn2YdcDgsY&amp;_nc_zt=23&amp;_nc_ht=scontent-bcn1-1.cdninstagram.com&amp;_nc_gid=HC1rk34eenNdB9I0qovuwg&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQUCgDQVOTGSK3Nzh9Ofaqp800SprnXKsA1S93j89tJyOg&amp;oe=6B1A78DF" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>7</b> <a href="https://www.instagram.com/p/DgjeTuLgClb/" target="_blank" rel="noopener noreferrer">@mothershipsg</a> · 98.3K views · 19h · SG publisher</span>literally lighting up dynamites!!! 🧨💜 Universal Studios Sing…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjVEfdjfBz/" target="_blank" rel="noopener noreferrer"><img src="https://scontent-ham3-1.cdninstagram.com/v/t51.82787-15/944350461_18665966779015202_5207898694006152016_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTE2OTU1Nzk0NTMxNTQ0MzE4NjY1OTY2Nzc2MDE1MjAy.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=B6rWjWWwd_wQ7kNvwH96oeD&amp;_nc_oc=AdrGCqzJAIqn3V2KPTcMyIkIltbmBqJSfAqWACUSGr-YMVqXhV1srWDQedXYFLTV_WI&amp;_nc_zt=23&amp;_nc_ht=scontent-ham3-1.cdninstagram.com&amp;_nc_gid=rntC5chbwtm-BTX8psdjqw&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQXm0JPYqFFoiIbT72H26I3rZjW-2d_X4PB6DapjMw0yaA&amp;oe=6B1A95FA" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>8</b> <a href="https://www.instagram.com/p/DgjVEfdjfBz/" target="_blank" rel="noopener noreferrer">@channelnewsasia</a> · 92.6K views · 21h · SG publisher</span>Singapore Prime Minister Lawrence Wong said he and Malaysia…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DghPI_IREs1/" target="_blank" rel="noopener noreferrer"><img src="https://instagram.fein1-2.fna.fbcdn.net/v/t51.82787-15/940667679_18611088406071647_4603813419253756097_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=111&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NDU4MDUyODU5MzMyNDg1MzE4NjExMDg4NDAzMDcxNjQ3.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=P-gTOX31q9kQ7kNvwHq8hTN&amp;_nc_oc=AdqmxiFJopv9JbONZCjGIFJjbDsApJRwz-pTOkmcgt09M-VQdsmfECFm6vKzZiyjrf0&amp;_nc_zt=23&amp;_nc_ht=instagram.fein1-2.fna&amp;_nc_gid=gGY_KaOXk0fpQU30-Pb9CQ&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQX6CKG7Eb7Tc7tbt4VN-uymUQskUyiiymxmuHvyhQnyig&amp;oe=6B1A8D37" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>9</b> <a href="https://www.instagram.com/p/DghPI_IREs1/" target="_blank" rel="noopener noreferrer">@stompsingapore</a> · 91.6K views · 40h · SG creator</span>“See you next week.” 15-year-old Jenna Chan left for the Mal…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjuDhzziK9/" target="_blank" rel="noopener noreferrer"><img src="https://instagram.fbrs4-2.fna.fbcdn.net/v/t51.82787-15/941530442_18653592367014029_8522882558000838516_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTI3OTQ0MjkwOTQwNTg4NTE4NjUzNTkyMzYxMDE0MDI5.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=NXqVo0wvxZQQ7kNvwHX1-m3&amp;_nc_oc=AdrQap3youBXsHkBq3XAT-_VclBOQvBsMGBZctBitz5jFUDxBsGykvPneJtNoNTtLzruzxDJslcjbb-XnxiXEV2t&amp;_nc_zt=23&amp;_nc_ht=instagram.fbrs4-2.fna&amp;_nc_gid=ChVHcA8Q0uf42Pv-vLpgRg&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQVUasgo-tFG_zsKT1FspSxi-2tSIFcFV6DYW1Q0IUisGQ&amp;oe=6B1A63C8" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>10</b> <a href="https://www.instagram.com/p/DgjuDhzziK9/" target="_blank" rel="noopener noreferrer">@straits_times</a> · 86.6K views · 17h · SG publisher</span>Nothing beats a nice stroll through Ipoh. 🇲🇾 PM Lawrence Won…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/Dgh9GfIAPEP/" target="_blank" rel="noopener noreferrer"><img src="https://scontent-phl2-1.cdninstagram.com/v/t51.82787-15/945415129_18653422780014029_5667078950477872732_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NDc4MjY2NjkyOTcyOTgwNzE4NjUzNDIyNzc3MDE0MDI5.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=vPN-IMkUs1YQ7kNvwF5SrH2&amp;_nc_oc=AdrDaBcshZ8CckXzOTtK7Ggd-NtToOlmvLoYJbjy6n-SpxEG2om0-S6zVrYNwxf7q5LYx7SSvrL8aHZ2XggS_wNo&amp;_nc_zt=23&amp;_nc_ht=scontent-phl2-1.cdninstagram.com&amp;_nc_gid=l5Hz4c6I2lWr_ULkDkjzJA&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQWHOBNStpT6IOPbqluR3Bc_pk9vIdlLiwOAjRpwiFYcCA&amp;oe=6B1A6620" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>11</b> <a href="https://www.instagram.com/p/Dgh9GfIAPEP/" target="_blank" rel="noopener noreferrer">@straits_times</a> · 80.5K views · 33h · SG publisher</span>💜 ARMYs, ready for some FYA-works? 🎆 A fireworks display set…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjVoxXkyvS/" target="_blank" rel="noopener noreferrer"><img src="https://instagram.fcgh3-1.fna.fbcdn.net/v/t51.82787-15/945524774_18665967991015202_4649772539955293965_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTE3MjA1MTA3MzUxMDM1NDE4NjY1OTY3OTg4MDE1MjAy.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=mKkKL-iUESoQ7kNvwH4_Fj4&amp;_nc_oc=Adoxv9ULIieXwzCv7Dc5Ukafqa4McEW9IDw9NLj6WUBK0LaTHqT8hG8i-5nQmibMq_Q&amp;_nc_zt=23&amp;_nc_ht=instagram.fcgh3-1.fna&amp;_nc_gid=BC_OfqEI2c3avsBzT6Nt5g&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQXRjVV2xu_hNgZaydnz_PGkwNJRmwX1K5VTVFl_7C-Zvg&amp;oe=6B1A93FF" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>12</b> <a href="https://www.instagram.com/p/DgjVoxXkyvS/" target="_blank" rel="noopener noreferrer">@channelnewsasia</a> · 67.2K views · 21h · SG publisher</span>Malaysian Prime Minister Anwar Ibrahim said Malaysia and Sin…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjRqswPs0T/" target="_blank" rel="noopener noreferrer"><img src="https://scontent-bsb1-1.cdninstagram.com/v/t51.82787-15/940432464_18611271229071647_6912640950540723173_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTE1NDU5MTM3MTYxMTQxMTE4NjExMjcxMjI2MDcxNjQ3.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&amp;_nc_ohc=-6UmQZ1MLHAQ7kNvwHCynIU&amp;_nc_oc=AdoytZZCiqW4iIt9apk3ym-fYlc1OQdNPXCGmXUibbKAZpgRhsnBRXuyXcxMN7slMmg&amp;_nc_zt=23&amp;_nc_ht=scontent-bsb1-1.cdninstagram.com&amp;_nc_gid=o2C5S2Mjn1-mw-cpIm6XBw&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&amp;oh=00_AQXdsT5thxlcqP7ThAHsjy__l-ibfFn0IkCaYkazIAsXpA&amp;oe=6B1A81A0" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>13</b> <a href="https://www.instagram.com/p/DgjRqswPs0T/" target="_blank" rel="noopener noreferrer">@stompsingapore</a> · 65.4K views · 21h · SG creator</span>After reading several reports of strangers entering Build-To…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjtyARCbp4/" target="_blank" rel="noopener noreferrer"><img src="https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/942683417_18654348274022639_3244790916602371477_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTI3ODIzODY2MTUyNDA4ODE4NjU0MzQ4MjcxMDIyNjM5.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=qDtEmuJFwEcQ7kNvwERqtkY&amp;_nc_oc=Adph-xP1pjGt9apuvaAyqCtjqDrkG6lcv8smd8VlWm5CpNA0mQ_711BAy05f41Wg4K0&amp;_nc_zt=23&amp;_nc_ht=scontent-lhr11-1.cdninstagram.com&amp;_nc_gid=98aQ1vYrPzeTkGAUq-BDuA&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQVLF29bbY6513gbiRVzsFja8CgFhB_zjm4tBpDaSEuneg&amp;oe=6B1A9679" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>14</b> <a href="https://www.instagram.com/p/DgjtyARCbp4/" target="_blank" rel="noopener noreferrer">@mothershipsg</a> · 63.5K views · 17h · SG publisher</span>Till next time, my friend 👋 PM Wong and Malaysian Prime Mini…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/Dgg2H3GIuvO/" target="_blank" rel="noopener noreferrer"><img src="https://scontent-waw2-2.cdninstagram.com/v/t51.71878-15/928144899_2131613530795835_3188167220221276164_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NDQ3MDUwMDA4NTM5NDM4MjIwODMwNjY1NjU3Mjc5MTc%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&amp;_nc_ohc=GJVoeXswbLoQ7kNvwE9oBGX&amp;_nc_oc=AdpLkzO0Lx9vDSYut6_UiuZQjagyZb7raoD1S5vyRxZpRaVjisj-CQthURNnpansz98&amp;_nc_zt=23&amp;_nc_ht=scontent-waw2-2.cdninstagram.com&amp;_nc_gid=GOpEBuCe06QVtl5TdgSgEQ&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&amp;oh=00_AQX-AWAAEK9uQ1GHqqpFCba04EtbEvk2vkCmYlwPHmTRlg&amp;oe=6B1A7703" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>15</b> <a href="https://www.instagram.com/p/Dgg2H3GIuvO/" target="_blank" rel="noopener noreferrer">@sgfollowsall</a> · 57.2K views · 44h · SG creator</span>1 person has died after a fire broke out in a silo on Jurong…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DghLDdKxoTD/" target="_blank" rel="noopener noreferrer"><img src="https://scontent-itm1-1.cdninstagram.com/v/t51.82787-15/941048790_18611084041071647_5984641175877993806_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NDU2MjU1NjM0NDc2MzU4NzE4NjExMDg0MDQ0MDcxNjQ3.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=GUcgQaFtdYAQ7kNvwEjMBVL&amp;_nc_oc=AdoeuaPh8R39GGXfblS48lHKj__vHVe4G9piz4V_0M0m3BCe9FeRHz_AAzMzsH1Ng1c&amp;_nc_zt=23&amp;_nc_ht=scontent-itm1-1.cdninstagram.com&amp;_nc_gid=6NAdya25zkJVZajdLLXcVQ&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQXgwcdxS4XY_Voe0ftkBCPwsBXjHrFGe_g9BVSZ8auNtw&amp;oe=6B1A979A" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>16</b> <a href="https://www.instagram.com/p/DghLDdKxoTD/" target="_blank" rel="noopener noreferrer">@stompsingapore</a> · 44.1K views · 41h · SG creator</span>The post took an even more heartwarming turn when the woman…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjaA4VvdRt/" target="_blank" rel="noopener noreferrer"><img src="https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/944948284_18653590621014029_1012821861730765206_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTE5MTMwMDAxMjQzMDQ0NTE4NjUzNTkwNjE4MDE0MDI5.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&amp;_nc_ohc=2lyjrYktEysQ7kNvwGfhYIY&amp;_nc_oc=Adq2wXOSsUOQCWmteEsPVasee0MZu_KwLAPv0gI-q7327jRsuMRSJ-XM_sH4WJrtUz0&amp;_nc_zt=23&amp;_nc_ht=scontent-icn2-1.cdninstagram.com&amp;_nc_gid=lZR5vjKpXGd68v_0RENB5Q&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&amp;oh=00_AQWYQUOiDPW5kTOu8pOGH5hFv95DMGgwJ8a-_SerUEHsrA&amp;oe=6B1A8258" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>17</b> <a href="https://www.instagram.com/p/DgjaA4VvdRt/" target="_blank" rel="noopener noreferrer">@straits_times</a> · 43.7K views · 20h · SG publisher</span>PM Lawrence Wong said maritime delimitation is a complex pro…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjZQ06MNCJ/" target="_blank" rel="noopener noreferrer"><img src="https://instagram.fpoz5-1.fna.fbcdn.net/v/t51.82787-15/944755106_18648574840059482_7110831428938677623_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTE4Nzk5Nzc5NDA5NTI0MTE4NjQ4NTc0ODM3MDU5NDgy.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=Z1cL0qSQI2oQ7kNvwENDYbU&amp;_nc_oc=Ado0G-K_wAFZLXW428sPKSbxUYJzJnC32eMZzW1PQWvP1xJe9ph4pMoBWiR6i0bwbUM&amp;_nc_zt=23&amp;_nc_ht=instagram.fpoz5-1.fna&amp;_nc_gid=TL3NYuYNTGpGNBNh-iVy-w&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQWDKXrHngrsuRu9TRW2yNuOYLD-LAf5KctvQjEu2Z7GVw&amp;oe=6B1A69C8" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>18</b> <a href="https://www.instagram.com/p/DgjZQ06MNCJ/" target="_blank" rel="noopener noreferrer">@asiaonecom</a> · 40.1K views · 20h · SG publisher</span>that Tambun in Ipoh is Malaysia Prime Minister Anwar Ibrahim…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgkNaS6NAqM/" target="_blank" rel="noopener noreferrer"><img src="https://instagram.ffuk3-1.fna.fbcdn.net/v/t51.82787-15/944681547_18655026985019195_245331692153905692_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=109&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTQxNzM0NjkwMDQyOTQ1MjE4NjU1MDI2OTgyMDE5MTk1.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&amp;_nc_ohc=FYUPe3JHeEcQ7kNvwH45hnM&amp;_nc_oc=Adqu6sB3fkHUetpPiupW648G7DfLsQgxDg0r2RxsVtMYrFXuc3PGQ0iumkcJcIOv4vE&amp;_nc_zt=23&amp;_nc_ht=instagram.ffuk3-1.fna&amp;_nc_gid=qncQzaGCjvk-euSn_-6VWw&amp;_nc_ss=70b8c&amp;_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&amp;oh=00_AQWEWl5yhd0loi5ztlHEvlK2COn1qTXYXoss7FEn6KIhLA&amp;oe=6B1A877B" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>19</b> <a href="https://www.instagram.com/p/DgkNaS6NAqM/" target="_blank" rel="noopener noreferrer">@zaobaosg</a> · 39.9K views · 12h · SG publisher</span>圣淘沙变“BTS痛岛”，打卡攻略在这里！ 配合新加坡旅游局与韩国天团防弹少年团（BTS）所属经纪公司HYBE合作的全城大…</figcaption></figure><figure class="ig"><a class="ig-cover" href="https://www.instagram.com/p/DgjmeIjPKvL/" target="_blank" rel="noopener noreferrer"><img src="https://instagram.fwaw9-1.fna.fbcdn.net/v/t51.82787-15/942595113_1832400348077720_6294655819020537614_n.jpg?stp=dst-jpg_e15_tt6&amp;_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=NDA0NTI0NjA4Njg0MTY3NDY5OTE4MzI0MDAzNDQ3NDQzODc%3D.3-ccb7-5&amp;ccb=7-5&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&amp;_nc_ohc=MtbKiyUGkDcQ7kNvwEBPPf4&amp;_nc_oc=AdoSrYtGYqthaM-Z8El-uu95X4RfEl23MdCsCMW6qe4pmKooAqwZKwKL8SXMsH2lz0A&amp;_nc_zt=23&amp;_nc_ht=instagram.fwaw9-1.fna&amp;_nc_gid=d07tmcegZQc9eyq7t_xkvQ&amp;_nc_ss=70789&amp;_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&amp;oh=00_AQWvylkb1toomqHhD5lrW7lkHgaqNm5OxHklJZrpY1EFyg&amp;oe=6B1A6924" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"><span class="play">▶</span></a><figcaption><span class="ig-meta"><b>20</b> <a href="https://www.instagram.com/p/DgjmeIjPKvL/" target="_blank" rel="noopener noreferrer">@mothershipsg</a> · 36.8K views · 18h · SG publisher</span>Prime Minister and Minister for Finance Lawrence Wong said h…</figcaption></figure></div></details><!--/IG-->
+      <dl>
+        <dt>What</dt>
+        <dd>@ghibli_ojisan asks “Singaporeans, be honest… do you do this even when you’re in Japan?”, No. 6 on SG Instagram at 108.3K views and 104 comments.</dd>
+        <dt>Trendjack</dt><dd class="angle"><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Reply in the comments: <em>“Name the Singapore habit you packed by accident.”</em> · viral</span></li><li class="cal-idea"><span class="n">2</span><span>Insider observation: <em>“You can leave Singapore. The urge to chope a seat flies with you.”</em> · award</span></li></ul></dd>
+        <dt>Source</dt>
+        <dd class="src">Instagram · <a href="https://www.instagram.com/p/DgjQZJOzln_/" target="_blank" rel="noopener noreferrer">@ghibli_ojisan</a> (5 Dec)</dd>
+      </dl>
+    </article>
+    <article class="trend">
+      <div class="trend-top">
+        <h3>Instagram · No. 2 slot · CCTV in a new BTO</h3>
+        <span class="heat rise">Rising</span>
+      </div>
+      
+      <dl>
+        <dt>What</dt>
+        <dd>Stomp’s post on a BTO owner who installed CCTV after reports of strangers entering new flats, then caught one two days into his renovation, No. 13 on SG Instagram at 65.4K views.</dd>
+        <dt>Trendjack</dt><dd class="angle"><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Utility: <em>“Renovation week: write down who holds a key.”</em> A one-card checklist for new owners · viral</span></li></ul></dd>
+        <dt>Risk</dt><dd class="risk">⚠ HANDLE CAREFULLY: a possible trespass; no jokes about intruders.</dd>
+        <dt>Source</dt>
+        <dd class="src">Instagram · <a href="https://www.instagram.com/p/DgjRqswPs0T/" target="_blank" rel="noopener noreferrer">@stompsingapore</a> (5 Dec)</dd>
+      </dl>
+    </article>
+    <article class="trend">
+      <div class="trend-top">
+        <h3>Trading cards, receipts please</h3>
+        <span class="heat rise">Rising</span>
+      </div>
+      
+      <dl>
+        <dt>What</dt>
+        <dd>Singapore Customs reminded travellers to keep receipts for trading cards bought overseas and declare any above their GST relief, citing Pokémon and One Piece demand.</dd>
+        <dt>Trendjack</dt><dd class="angle"><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Insider observation: <em>“The rarest card in the binder is now the receipt.”</em> · viral</span></li></ul></dd>
+        <dt>Our brands</dt><dd><details class="brand-fit"><summary>For our brands (1) <span class="chip">UOB</span></summary><ul class="brand-ideas">
+  <li class="brand-idea"><span class="chip">UOB</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Utility: <em>“Customs accepts transaction records. Your statement is one.”</em> A how-to on finding an overseas spend · viral ⚠ review: Customs wording verbatim; hold until StanChart restores service</span></li><li class="cal-idea"><span class="n">2</span><span>Insider observation: <em>“Sleeved, toploaded, mint. The receipt: folded in your back pocket.”</em> · award</span></li><li class="cal-idea"><span class="n">3</span><span>Format remix: a pack-opening Reel where the final rare pull is the receipt · viral</span></li></ul></span></li>
+</ul></details></dd>
+        <dt>Source</dt>
+        <dd class="src"><a href="https://goodyfeed.com/buying-trading-cards-overseas-customs-says-keep-receipts-and-declare-taxable-purchases/">Goody Feed</a>, citing Lianhe Zaobao (5 Dec)</dd>
+      </dl>
+    </article>
+    <article class="trend">
+      <div class="trend-top">
+        <h3>Two money apps down at once</h3>
+        <span class="heat peak">Peaking</span>
+      </div>
+      
+      <dl>
+        <dt>What</dt>
+        <dd>Standard Chartered’s online and mobile banking stayed down into Saturday night, while Instarem suspended transfers and amaze card payments after “unusual activity”.</dd>
+        <dt>Trendjack</dt><dd class="none">No clean trendjack: people can’t reach their money, and any brand post reads as gloating or as advice.</dd>
+        <dt>Risk</dt><dd class="risk">⚠ HANDLE CAREFULLY: customers locked out; no brand content into it.</dd>
+        <dt>Our brands</dt><dd><p class="brand-flag"><span class="chip">UOB</span><span>⚠ A rival bank’s outage and a fintech’s suspension. UOB stays out: no “our app works” posts, and no scam-alert pivot unless a scam is reported.</span></p></dd>
+        <dt>Source</dt>
+        <dd class="src"><a href="https://goodyfeed.com/standard-chartereds-online-mobile-banking-outage-extends-into-saturday-night/">Goody Feed</a>; <a href="https://goodyfeed.com/instarem-discloses-unusual-system-activity-as-transfers-amaze-payments-remain-suspended/">Goody Feed</a> (5 Dec)</dd>
+      </dl>
+    </article>
+    <article class="trend">
+      <div class="trend-top">
+        <h3>An EV brochure gets the charging wrong</h3>
+        <span class="heat rise">Rising</span>
+      </div>
+      
+      <dl>
+        <dt>What</dt>
+        <dd>188 Xpeng L03 buyers petitioned after sales sheets listed 11kW AC charging and a revised one says 6.6kW; the distributor admits a brochure error.</dd>
+        <dt>Trendjack</dt><dd class="none">No clean trendjack: a buyer complaint about another brand; joining in reads as a put-down.</dd>
+        <dt>Our brands</dt><dd><p class="brand-flag"><span class="chip">BMW</span><span>⚠ A rival EV’s charging-spec complaint. Stay out, and check every charging figure in live BMW copy against BMW Singapore’s own spec sheet.</span></p><p class="brand-flag"><span class="chip">MINI</span><span>⚠ Same story for MINI’s EVs: no comment, and a copy check on any kW figure currently running.</span></p></dd>
+        <dt>Source</dt>
+        <dd class="src"><a href="https://goodyfeed.com/petition-draws-188-signatures-over-xpeng-l03s-11kw-charging-claim-distributor-admits-brochure-error/">Goody Feed</a>, citing Shin Min (5 Dec)</dd>
+      </dl>
+    </article>
+  </section>
+  <section class="sec">
+    <div class="sec-head"><h2>No-go list</h2><span class="note">trending, untouchable</span></div>
+    <div class="sec-rule"></div>
+    <div class="nogo">
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>A car into an HDB kitchen</h4><p>TikTok No. 1. An accident: BMW and MINI stay off.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>A cockroach reported in a soya drink</h4><p>TikTok No. 2. Food safety: Dunkin’ stays off.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>A Bukit Timah house burglary</h4><p>TikTok No. 3. Police investigation.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>The Ipoh retreat, maritime boundaries, RTS and JS-SEZ</h4><p>TikTok Nos. 5–7, 13–14, 16–17; Instagram Nos. 2–3, 5, 8, 10, 12, 14, 17–18, 20. Bilateral.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>Pritam Singh at the Oxford Union</h4><p>TikTok No. 11. Politics.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>“Who’s fault?” road clip</h4><p>Instagram No. 4. A road incident.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>A family remembers Jenna Chan</h4><p>Instagram No. 9. A death.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>The Jurong Island silo death</h4><p>Instagram No. 15. A death.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>A kind customer and a wheelchair user</h4><p>Instagram No. 16. Disability is never a prop.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>A Jurong West lift lobby collapse; a missing 10-year-old</h4><p>Mothership. Incident; a child’s safety.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>Two motorcyclists dead; a Yishun boy left disabled</h4><p>Goody Feed; Mothership. Deaths, courts.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>A police officer shoved in Hougang</h4><p>Goody Feed. Courts: Hougang Mall stays off.</p></div></div>
+      <div class="nogo-item"><span class="nogo-x">&#10005;</span><div><h4>A Korean nominee’s old remarks on Singaporeans</h4><p>The Independent. Nationality.</p></div></div>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="sec-head"><h2>Calendar</h2><span class="note">★★★ major · ★★ worth a post · ★ if it fits</span></div>
+    <div class="sec-rule"></div>
+    <div class="cal">
+      <div class="cal-row" id="ev-2026-12-06">
+        <span class="cal-date">SUN 6 DEC</span><span class="cal-away">Today</span>
+        <div class="cal-body">
+          <h4>BYD Singapore Marathon <span class="stars s3">★★★</span></h4>
+          <p class="cal-why">The 42.195km flags off at 4.30am from the F1 Pit Building and finishes at the National Stadium, with a seven-hour cut-off, per Little Big Red Dot.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Insider observation: <em>“Seven hours to finish. Seven days to stop talking about it.”</em> · viral</span></li><li class="cal-idea"><span class="n">2</span><span>Format remix: each finisher’s first meal, one plate per runner, no times · award</span></li></ul>
+          <details class="brand-fit"><summary>For our brands (3) <span class="chip">AIA</span><span class="chip">HYROX</span><span class="chip">OSIM</span></summary><ul class="brand-ideas">
+  <li class="brand-idea"><span class="chip">AIA</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Into the reaction: <em>“To everyone who cheered a stranger at 5am: that counted too.”</em> · award</span></li><li class="cal-idea"><span class="n">2</span><span>Format remix: a “who got me to the start line” Story template, runners tag their driver · viral</span></li><li class="cal-idea"><span class="n">3</span><span>Insider observation: <em>“The medal is for the runner. The 3am alarm was for the whole house.”</em> · award</span></li></ul></span></li>
+  <li class="brand-idea"><span class="chip">HYROX</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Product punchline: <em>“42.195km done. Now try 8km with furniture.”</em> Sign-up link · viral</span></li><li class="cal-idea"><span class="n">2</span><span>Into the reaction: <em>“Finished at 11. Asked about the next race at 11.05.”</em> · viral</span></li><li class="cal-idea"><span class="n">3</span><span>Insider observation: <em>“Runners count kilometres. We count stations. Nobody counts the warm-up.”</em> · award</span></li></ul></span></li>
+  <li class="brand-idea"><span class="chip">OSIM</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Product punchline: <em>“You did 42km. Let the chair do the last one.”</em> A medal on an empty armrest · award ⚠ review: no recovery or health claim</span></li><li class="cal-idea"><span class="n">2</span><span>Into the reaction: <em>“Monday’s office stairs are the real finish line.”</em> · viral</span></li><li class="cal-idea"><span class="n">3</span><span>Format remix: medals hung on one chair, one per family member who ran, slow pan · award</span></li></ul></span></li>
+</ul></details>
+        </div>
+      </div>
+      <div class="cal-row" id="ev-2026-12-13">
+        <span class="cal-date">SUN 13 DEC</span><span class="cal-away">7d</span>
+        <div class="cal-body">
+          <h4>Doulos Hope’s last day at VivoCity <span class="stars s1">★</span></h4>
+          <p class="cal-why">A free floating bookfair docked outside VivoCity until 13 Dec, per The Smart Local.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Insider observation: <em>“Singapore lost bookshops and gained one that sails away.”</em> · award</span></li></ul>
+        </div>
+      </div>
+      <div class="cal-row" id="ev-2026-12-17">
+        <span class="cal-date">THU 17 DEC</span><span class="cal-away">11d</span>
+        <div class="cal-body">
+          <h4>BTS in Singapore <span class="stars s3">★★★</span> <span class="lead">⏰ Lead time</span></h4>
+          <p class="cal-why">Four sold-out nights, 17, 19, 20 and 22 Dec; the free Feel Alive Zone at Stadium Riverside Walk runs 9–22 Dec, per The Smart Local.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Into the reaction: <em>“No ticket? The fan zone is free and the roof lights up anyway.”</em> · viral</span></li></ul>
+          <details class="brand-fit"><summary>For our brands (2) <span class="chip">Samsung</span><span class="chip">Dunkin'</span></summary><ul class="brand-ideas">
+  <li class="brand-idea"><span class="chip">Samsung</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Product punchline: <em>“Seat 40 rows back. Wallpaper from row one.”</em> A fan’s own lock screen · viral ⚠ review: no BTS marks or likeness without rights</span></li><li class="cal-idea"><span class="n">2</span><span>Utility: a card on filming a stadium show without blocking the person behind you, no specs · award</span></li><li class="cal-idea"><span class="n">3</span><span>Format remix: a fan-chant lyric card sized for a phone held up in the dark · viral ⚠ review: no BTS audio, lyrics or lightstick marks without rights</span></li></ul></span></li>
+  <li class="brand-idea"><span class="chip">Dunkin'</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Utility: <em>“Merch queue at 7am? Bring the box.”</em> A dozen, one lid open · viral</span></li><li class="cal-idea"><span class="n">2</span><span>Insider observation: <em>“Seven names, twelve doughnuts. The maths was never the point.”</em> · award ⚠ review: no BTS marks</span></li><li class="cal-idea"><span class="n">3</span><span>Format remix: a box as a setlist, one doughnut per show night, 17 to 22 · viral</span></li></ul></span></li>
+</ul></details>
+        </div>
+      </div>
+      <div class="cal-row" id="ev-2026-12-20">
+        <span class="cal-date">SUN 20 DEC</span><span class="cal-away">14d</span>
+        <div class="cal-body">
+          <h4>IKEA Vinterland’s last day, Tampines <span class="stars s2">★★</span></h4>
+          <p class="cal-why">IKEA’s own moment: snow, a market and Santa sessions, 4–20 Dec, per Little Big Red Dot.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Format remix: the last snow of the year, shot at a child’s eye level · award</span></li></ul>
+          <details class="brand-fit"><summary>For our brands (1) <span class="chip">IKEA</span></summary><ul class="brand-ideas">
+  <li class="brand-idea"><span class="chip">IKEA</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Insider observation: <em>“The only snow in Singapore comes flat-packed.”</em> · viral ⚠ review: confirm Vinterland on IKEA SG’s own page</span></li><li class="cal-idea"><span class="n">2</span><span>Utility: <em>“Last weekend of snow. Go early, eat after.”</em> Session times from IKEA’s own page · viral ⚠ review: times from IKEA SG only</span></li><li class="cal-idea"><span class="n">3</span><span>Product punchline: one snow-dusted armchair, <em>“Winter lasted seventeen days. The armchair stays all year.”</em> · award</span></li></ul></span></li>
+</ul></details>
+        </div>
+      </div>
+      <div class="cal-row" id="ev-2026-12-21">
+        <span class="cal-date">MON 21 DEC</span><span class="cal-away">15d</span>
+        <div class="cal-body">
+          <h4>PEANUTS pop-up reaches Hougang Mall <span class="stars s2">★★</span></h4>
+          <p class="cal-why">L3 Event Area, 21 Dec–3 Jan, one stop on a Frasers malls run, per The Smart Local.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Format remix: the smallest Christmas tree in each HDB block, shot proudly · viral</span></li></ul>
+          <details class="brand-fit"><summary>For our brands (1) <span class="chip">Hougang Mall</span></summary><ul class="brand-ideas">
+  <li class="brand-idea"><span class="chip">Hougang Mall</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Insider observation: <em>“Same mall you grew up in. New excuse to bring the kids.”</em> · award</span></li><li class="cal-idea"><span class="n">2</span><span>Utility: <em>“21 Dec to 3 Jan, L3.”</em> A date card for northeast parents planning the last holiday week · viral ⚠ review: dates from Hougang Mall’s own page</span></li><li class="cal-idea"><span class="n">3</span><span>Format remix: a family-photo wall at the pop-up, reshared weekly to 3 Jan · viral ⚠ review: no PEANUTS art without licence; family consent</span></li></ul></span></li>
+</ul></details>
+        </div>
+      </div>
+      <div class="cal-row" id="ev-2026-12-23">
+        <span class="cal-date">WED 23 DEC</span><span class="cal-away">17d</span>
+        <div class="cal-body">
+          <h4>PACX Nights, Bayfront <span class="stars s1">★</span></h4>
+          <p class="cal-why">Free themed nights from 23 Dec, opening with a retro dance night, per Little Big Red Dot.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Insider observation: <em>“Retro night: the one where parents know every song.”</em> · viral</span></li></ul>
+        </div>
+      </div>
+      <div class="cal-row" id="ev-2026-12-24">
+        <span class="cal-date">THU 24 DEC</span><span class="cal-away">18d</span>
+        <div class="cal-body">
+          <h4>Orchard’s Christmas Eve street party <span class="stars s3">★★★</span></h4>
+          <p class="cal-why">ION Orchard to Ngee Ann City closes to traffic, 8pm–12.15am, per The Smart Local.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Format remix: the road you usually drive down, filmed from the middle of it · viral</span></li></ul>
+          <details class="brand-fit"><summary>For our brands (2) <span class="chip">ORBA</span><span class="chip">Centrepoint</span></summary><ul class="brand-ideas">
+  <li class="brand-idea"><span class="chip">ORBA</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Insider observation: <em>“Tonight the double yellow lines are a dance floor.”</em> · award</span></li><li class="cal-idea"><span class="n">2</span><span>Utility: a getting-there card: MRT exits, the closed stretch, the 12.15am end · viral ⚠ review: closure details from ORBA or LTA only</span></li><li class="cal-idea"><span class="n">3</span><span>Format remix: one fixed window, time-lapse from 7pm traffic to 9pm crowd · viral ⚠ review: building permission</span></li></ul></span></li>
+  <li class="brand-idea"><span class="chip">Centrepoint</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Format remix: one unbroken take walking from Somerset to the party, counting the lights · viral</span></li><li class="cal-idea"><span class="n">2</span><span>Utility: <em>“Before the party: dinner, a seat, a loo. After: same.”</em> A pre-party card · viral ⚠ review: hours from the mall’s own page</span></li><li class="cal-idea"><span class="n">3</span><span>Insider observation: <em>“Every Orchard Christmas has a ‘where are you?’ text. Ours is the answer.”</em> · award</span></li></ul></span></li>
+</ul></details>
+        </div>
+      </div>
+      <div class="cal-row" id="ev-2026-12-25">
+        <span class="cal-date">FRI 25 DEC</span><span class="cal-away">19d</span>
+        <div class="cal-body">
+          <h4>Christmas Day <span class="stars s3">★★★</span></h4>
+          <p class="cal-why">Public holiday and the year’s biggest family-outing day, per the MOM list cached in the repo.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Greeting: <em>“Merry Christmas.”</em> One card, nothing else</span></li><li class="cal-idea"><span class="n">2</span><span>Into the reaction: <em>“Secret Santa budget: $20. Secret Santa effort: visible.”</em> · viral</span></li></ul>
+          <details class="brand-fit"><summary>For our brands (1) <span class="chip">Tiong Bahru</span></summary><ul class="brand-ideas">
+  <li class="brand-idea"><span class="chip">Tiong Bahru</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Insider observation: <em>“Christmas in the estate: smaller tree, shorter walk home.”</em> · award</span></li><li class="cal-idea"><span class="n">2</span><span>Utility: a 24–26 Dec hours card from the mall’s own page · viral ⚠ review: hours from Tiong Bahru Plaza’s own page</span></li><li class="cal-idea"><span class="n">3</span><span>Collab: neighbourhood shopkeepers each name one Christmas habit, one card each · award ⚠ review: consent; habits as they describe them</span></li></ul></span></li>
+</ul></details>
+        </div>
+      </div>
+      <div class="cal-row" id="ev-2026-12-26">
+        <span class="cal-date">SAT 26 DEC</span><span class="cal-away">20d</span>
+        <div class="cal-body">
+          <h4>TEL5 and DTL3e open <span class="stars s2">★★</span></h4>
+          <p class="cal-why">Bedok South, Sungei Bedok and Xilin open, per Little Big Red Dot.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Insider observation: <em>“A whole estate’s ‘far’ just became ‘near’.”</em> · award</span></li></ul>
+        </div>
+      </div>
+      <div class="cal-row" id="ev-2026-12-27">
+        <span class="cal-date">SUN 27 DEC</span><span class="cal-away">21d</span>
+        <div class="cal-body">
+          <h4>Nintendo pop-up’s last day, VivoCity <span class="stars s1">★</span></h4>
+          <p class="cal-why">Japan-only merchandise and a Singapore-exclusive Mario tee, 10am–10pm daily to 27 Dec, per Little Big Red Dot.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Product punchline: <em>“Skipped the flight to Japan. Spent the airfare here.”</em> A haul Reel · viral</span></li></ul>
+        </div>
+      </div>
+      <div class="cal-row" id="ev-2026-12-31">
+        <span class="cal-date">THU 31 DEC</span><span class="cal-away">25d</span>
+        <div class="cal-body">
+          <h4>New Year’s Eve at Marina Bay <span class="stars s3">★★★</span> <span class="lead">⏰ Lead time</span></h4>
+          <p class="cal-why">The fireworks are at 10.30pm, not midnight, per Little Big Red Dot.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Into the reaction: <em>“Countdown at 10.30. Home by midnight. Growing up looks like this.”</em> · viral</span></li></ul>
+          <details class="brand-fit"><summary>For our brands (1) <span class="chip">Samsung</span></summary><ul class="brand-ideas">
+  <li class="brand-idea"><span class="chip">Samsung</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Product punchline: <em>“Fireworks at 10.30. By midnight you’re editing.”</em> One night shot · viral ⚠ review: no night-mode claims unless on Samsung SG’s page</span></li><li class="cal-idea"><span class="n">2</span><span>Insider observation: <em>“The best New Year video is the one where you filmed your friends instead.”</em> · award</span></li><li class="cal-idea"><span class="n">3</span><span>Format remix: split screen, Marina Bay at 10.30pm and an HDB corridor at midnight · viral</span></li></ul></span></li>
+</ul></details>
+        </div>
+      </div>
+      <div class="cal-row" id="ev-2027-01-04">
+        <span class="cal-date">MON 4 JAN</span><span class="cal-away">29d</span>
+        <div class="cal-body">
+          <h4>Term 1 starts <span class="stars s2">★★</span></h4>
+          <p class="cal-why">P1 and K1 start 4 Jan, other levels 5 Jan; the year runs to 19 Nov, per Little Big Red Dot.</p>
+          <ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Utility: <em>“Name labels, water bottle, a spare in the bag.”</em> A P1 checklist card · viral</span></li></ul>
+          <details class="brand-fit"><summary>For our brands (1) <span class="chip">IKEA</span></summary><ul class="brand-ideas">
+  <li class="brand-idea"><span class="chip">IKEA</span><span><ul class="cal-ideas"><li class="cal-idea"><span class="n">1</span><span>Product punchline: <em>“The desk is ready. Homework will happen on the floor anyway.”</em> · viral</span></li><li class="cal-idea"><span class="n">2</span><span>Insider observation: <em>“The first day of P1 is hardest on whoever assembled the bunk bed.”</em> · award</span></li><li class="cal-idea"><span class="n">3</span><span>Utility: a study corner for under a metre of wall · award ⚠ review: no prices or sizes unless from IKEA SG’s page</span></li></ul></span></li>
+</ul></details>
+        </div>
+      </div>
+    </div>
+
+    <div class="gap">
+      <h4>Beyond 30 days — start now</h4>
+      <p><strong>8 Jan, 33 days</strong>: Jay Chou’s Carnival II tour, three nights at the National Stadium, 8–10 Jan, per Little Big Red Dot.</p>
+      <p><strong>19 Feb, 75 days</strong>: Chingay Parade 2027, 19–20 Feb, tickets from $20, per The Smart Local.</p>
+    </div>
+  </section>
+  <section class="sec" id="debug" hidden>
+    <div class="sec-head"><h2>Source ledger</h2><span class="note">debug</span></div>
+    <div class="sec-rule"></div>
+    <table class="srcs">
+      <tr><th>Source</th><th>URL</th><th>Status</th><th>Fed</th></tr>
+      <tr><td>Apify · TikTok SG watchlist (clockworks/tiktok-profile-scraper)</td><td>https://api.apify.com/v2/acts/clockworks~tiktok-profile-scraper/runs</td><td class="ok">201</td><td>Run Wi8L3hnOk9C3WKCZc SUCCEEDED, 41 items; TikTok SG filter (both actors): 178 scraped / 106 SG / 72 dropped / 48h window, 19 shown (card)</td></tr>
+      <tr><td>Apify · TikTok SG hashtags (clockworks/tiktok-hashtag-scraper)</td><td>https://api.apify.com/v2/acts/clockworks~tiktok-hashtag-scraper/runs</td><td class="ok">201</td><td>Run DiqTmuefE8yteDgsG SUCCEEDED, 150 items (card)</td></tr>
+      <tr><td>Apify · Instagram SG watchlist (apify/instagram-reel-scraper)</td><td>https://api.apify.com/v2/acts/apify~instagram-reel-scraper/runs</td><td class="ok">201</td><td>Run y9PU32wwBqm263N53 SUCCEEDED, 78 items; Instagram SG filter (both actors): 249 scraped / 149 SG / 100 dropped / 48h window, 20 shown (card)</td></tr>
+      <tr><td>Apify · Instagram SG hashtags (apify/instagram-hashtag-scraper)</td><td>https://api.apify.com/v2/acts/apify~instagram-hashtag-scraper/runs</td><td class="ok">201</td><td>Run NsLR6f1SyzH47X31A SUCCEEDED, 180 items (card)</td></tr>
+      <tr><td>Google Trends SG RSS</td><td>https://trends.google.com/trending/rss?geo=SG</td><td class="ok">200</td><td>Context: football, bitcoin, Anwar; nothing used</td></tr>
+      <tr><td>NEA 24-hour forecast (data.gov.sg)</td><td>https://api.data.gov.sg/v1/environment/24-hour-weather-forecast</td><td class="ok">200</td><td>Context: thundery showers, 24–34°C</td></tr>
+      <tr><td>Live PSI</td><td>https://api.data.gov.sg/v1/environment/psi</td><td class="ok">200</td><td>Context: 24h PSI 42–54; no haze angle</td></tr>
+      <tr><td>Mothership feed (serves a sitemap)</td><td>https://mothership.sg/feed/</td><td class="ok">200</td><td>No-go 10, 11</td></tr>
+      <tr><td>Mothership · Science Centre Glowing Oceans</td><td>https://mothership.sg/2026/12/science-centre-singapore-bioluminescent-blooms/</td><td class="ok">200</td><td>Not used: a branded post</td></tr>
+      <tr><td>Goody Feed feed</td><td>https://goodyfeed.com/feed/</td><td class="ok">200</td><td>Trends 5–7; No-go 11, 12</td></tr>
+      <tr><td>Goody Feed · trading cards and Customs</td><td>https://goodyfeed.com/buying-trading-cards-overseas-customs-says-keep-receipts-and-declare-taxable-purchases/</td><td class="ok">200</td><td>Trend 5</td></tr>
+      <tr><td>Goody Feed · Standard Chartered outage</td><td>https://goodyfeed.com/standard-chartereds-online-mobile-banking-outage-extends-into-saturday-night/</td><td class="ok">200</td><td>Trend 6; UOB flag</td></tr>
+      <tr><td>Goody Feed · Instarem suspension</td><td>https://goodyfeed.com/instarem-discloses-unusual-system-activity-as-transfers-amaze-payments-remain-suspended/</td><td class="ok">200</td><td>Trend 6</td></tr>
+      <tr><td>Goody Feed · Xpeng L03 petition</td><td>https://goodyfeed.com/petition-draws-188-signatures-over-xpeng-l03s-11kw-charging-claim-distributor-admits-brochure-error/</td><td class="ok">200</td><td>Trend 7; BMW and MINI flags</td></tr>
+      <tr><td>Goody Feed · farewell gifts</td><td>https://goodyfeed.com/8-farewell-gifts-for-the-colleague-who-made-work-slightly-less-painful/</td><td class="ok">200</td><td>Considered; not a trend</td></tr>
+      <tr><td>The Independent SG feed.xml</td><td>https://theindependent.sg/feed.xml</td><td class="ok">200</td><td>No-go 13; job threads considered (career breaks ran 5 Dec)</td></tr>
+      <tr><td>The Smart Local feed</td><td>https://thesmartlocal.com/feed/</td><td class="ok">200</td><td>Calendar 13 Dec</td></tr>
+      <tr><td>The Smart Local · Doulos Hope</td><td>https://thesmartlocal.com/read/doulos-hope-floating-bookfair/</td><td class="ok">200</td><td>Calendar 13 Dec (text via feed)</td></tr>
+      <tr><td>The Smart Local · BTS activities</td><td>https://thesmartlocal.com/read/bts-singapore-activities-to-do/</td><td class="ok">200</td><td>Calendar 17 Dec</td></tr>
+      <tr><td>The Smart Local · PEANUTS Xmas at Frasers malls</td><td>https://thesmartlocal.com/read/peanuts-christmas-malls-frasers/</td><td class="ok">200</td><td>Calendar 21 Dec; Tiong Bahru Plaza pop-up to 27 Dec noted</td></tr>
+      <tr><td>The Smart Local · Christmas events</td><td>https://thesmartlocal.com/read/christmas-events-singapore/</td><td class="ok">200</td><td>Calendar 24 Dec</td></tr>
+      <tr><td>The Smart Local · Chingay 2027</td><td>https://thesmartlocal.com/read/chingay-parade-2027/</td><td class="ok">200</td><td>Beyond 30 days</td></tr>
+      <tr><td>Little Big Red Dot feed</td><td>https://littlebigreddot.com/feed/</td><td class="ok">200</td><td>Calendar 27 Dec; brand watch (Samsung SmartPlan)</td></tr>
+      <tr><td>Little Big Red Dot · Marathon guide</td><td>https://littlebigreddot.com/singapore-international-marathon-2026-guide/</td><td class="ok">200</td><td>Calendar 6 Dec</td></tr>
+      <tr><td>Little Big Red Dot · IKEA Vinterland</td><td>https://littlebigreddot.com/ikea-christmas-vinterland-tampines-2026/</td><td class="ok">200</td><td>Calendar 20 Dec</td></tr>
+      <tr><td>Little Big Red Dot · PACX Nights</td><td>https://littlebigreddot.com/pacx-nights-singapore-bayfront-december-2026/</td><td class="ok">200</td><td>Calendar 23 Dec</td></tr>
+      <tr><td>Little Big Red Dot · TEL5 and DTL3e</td><td>https://littlebigreddot.com/tel5-dtl3e-opening-26-december-2026-sungei-bedok-xilin/</td><td class="ok">200</td><td>Calendar 26 Dec</td></tr>
+      <tr><td>Little Big Red Dot · Nintendo pop-up</td><td>https://littlebigreddot.com/nintendo-pop-up-store-singapore-at-vivocity-open-to-27-december-with-japan-only-merchandise-and-a-postcard-at-s100/</td><td class="ok">200</td><td>Calendar 27 Dec (text via feed)</td></tr>
+      <tr><td>Little Big Red Dot · Marina Bay Countdown 2027</td><td>https://littlebigreddot.com/marina-bay-countdown-2027/</td><td class="ok">200</td><td>Calendar 31 Dec</td></tr>
+      <tr><td>Little Big Red Dot · MOE school holidays 2027</td><td>https://littlebigreddot.com/moe-school-holidays-2027-singapore-term-dates-breaks-and-off-in-lieu-days/</td><td class="ok">200</td><td>Calendar 4 Jan</td></tr>
+      <tr><td>Little Big Red Dot · Jay Chou Carnival II</td><td>https://littlebigreddot.com/jay-chou-carnival-ii-world-tour-2027-singapore-national-stadium/</td><td class="ok">200</td><td>Beyond 30 days</td></tr>
+      <tr><td>Little Big Red Dot · Samsung SmartPlan</td><td>https://littlebigreddot.com/samsung-smartplan-singapore-fixed-monthly-payments-3-to-5-years-of-repair-cover-and-relocation-installs-for-tvs/</td><td class="ok">200</td><td>Brand watch only; no facts on page</td></tr>
+      <tr><td>Little Big Red Dot · child myopia</td><td>https://littlebigreddot.com/child-myopia-singapore-healthhubs-2-hours-outdoors-a-day-and-the-eye-habits-to-start-these-school-holidays/</td><td class="ok">200</td><td>Considered; health, not used</td></tr>
+      <tr><td>calendar_seed.json (repo cache)</td><td>calendar_seed.json</td><td class="ok">200</td><td>Calendar 25 Dec</td></tr>
+      <tr><td>Web search · brand watch (BMW, MINI, Samsung, IKEA, OSIM, UOB)</td><td>search: BMW Singapore, MINI Singapore, Samsung Singapore, IKEA Singapore, OSIM, UOB December 2026</td><td class="ok">200</td><td>BMW Group Asia items to Aug; no incidents, no December events</td></tr>
+      <tr><td>Web search · brand watch (HYROX, AUFF, Dunkin’, Maersk, Rolls-Royce, Ferrari, malls)</td><td>search: HYROX Singapore, AIA Ultimate FitnessFest, … December 2026</td><td class="ok">200</td><td>AIA HYROX Singapore ran 26–29 Nov (Alvinology); no December SG date</td></tr>
+      <tr><td>IKEA Singapore (brand page)</td><td>https://www.ikea.com/sg/en/</td><td class="bad">blocked</td><td>—</td></tr>
+      <tr><td>Samsung Singapore (brand page)</td><td>https://www.samsung.com/sg/</td><td class="bad">blocked</td><td>—</td></tr>
+      <tr><td>UOB (brand page)</td><td>https://www.uob.com.sg/</td><td class="bad">blocked</td><td>—</td></tr>
+      <tr><td>OSIM Singapore (brand page)</td><td>https://www.osim.com/sg/</td><td class="bad">blocked</td><td>—</td></tr>
+      <tr><td>BMW Singapore (brand page)</td><td>https://www.bmw.com.sg/</td><td class="bad">blocked</td><td>—</td></tr>
+      <tr><td>CNA RSS</td><td>https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml</td><td class="bad">blocked</td><td>—</td></tr>
+      <tr><td>Straits Times RSS</td><td>https://www.straitstimes.com/news/singapore/rss.xml</td><td class="bad">blocked</td><td>—</td></tr>
+      <tr><td>Stomp RSS</td><td>https://stomp.straitstimes.com/rss.xml</td><td class="bad">blocked</td><td>Trend 4 rests on the Apify caption</td></tr>
+      <tr><td>AsiaOne Singapore</td><td>https://www.asiaone.com/singapore</td><td class="bad">blocked</td><td>—</td></tr>
+      <tr><td>r/singapore hot</td><td>https://www.reddit.com/r/singapore/hot.json?limit=30</td><td class="bad">blocked</td><td>—</td></tr>
+      <tr><td>Marketing-Interactive RSS</td><td>https://www.marketing-interactive.com/rss</td><td class="bad">blocked</td><td>—</td></tr>
+    </table>
+    <div class="gap">
+      <h4>Unresolved</h4>
+      <p><strong>TikTok skips</strong>: Nos. 1–3, 5–7, 11, 13–14, 16–17 are No-go. Nos. 9, 15 and 18 are dances with hashtag-only captions; Nos. 10 and 12 (BTS on Sentosa) extend the BTS trend that ran 5 Dec; No. 19 is a paid partnership.</p>
+      <p><strong>Trend 1</strong>: The video itself was not viewed; the page quotes the caption. The dancer’s age is unknown, so no line names, duets or reposts her: MINI’s angles borrow the caption’s format only.</p>
+      <p><strong>Trend 2</strong>: Why the bottles were rejected is unconfirmed; Shin Min’s own reporter test succeeded. No line explains the fault.</p>
+      <p><strong>Instagram skips</strong>: No. 1 (Fukuoka) ran 5 Dec. Nos. 2–3, 5, 8, 10, 12, 14, 17–18, 20 are bilateral; No. 4 is a road incident; Nos. 9 and 15 are deaths; No. 16 involves a wheelchair user; Nos. 7, 11 and 19 extend the BTS trend that ran 5 Dec.</p>
+      <p><strong>Trend 3</strong>: What “this” is in the video was not seen; the trendjack does not name it. @ghibli_ojisan qualifies on #sgig; the account’s base was not confirmed.</p>
+      <p><strong>Trend 4</strong>: Whether the person entering was a contractor or a trespasser is not stated in Stomp’s caption.</p>
+      <p><strong>Brand facts</strong>: IKEA, Samsung, UOB, OSIM and BMW pages are blocked; every fact-dependent line carries ⚠ review. Vinterland, PEANUTS and mall dates are third-party readings.</p>
+      <p><strong>Brand watch</strong>: UOB flagged (StanChart outage, a rival bank). BMW and MINI flagged (Xpeng spec error, a rival EV). Samsung SmartPlan (newsroom, 27 Nov) is not a dated event, so no Calendar row. No incident involving any other roster brand, parent group or rival.</p>
+      <p><strong>Calendar</strong>: HYROX: Singapore race ran 26–29 Nov; no December date. AUFF: no date found. Dongzhi not listed: no source fetched today gives its date. Gardens-A-Glow and Untitled Goose Game dropped as ongoing runs.</p>
+      <p><strong>Closed out from 5 Dec</strong>: Fukuoka, BTS fireworks, the cat, Punggol keys, IShowSpeed, Ninja Van and career breaks are not repeated. IShowSpeed’s Singapore date: not in today’s feeds.</p>
+      <p><strong>Dropped, High</strong>: UOB on the StanChart outage: a rival’s customers locked out of their money.</p>
+      <p><strong>Dropped, High</strong>: BMW and MINI on the Xpeng complaint: a put-down of a rival’s buyers.</p>
+      <p><strong>Dropped, High</strong>: IKEA on the BTO CCTV post: product beside a possible trespass.</p>
+      <p><strong>Dropped, High</strong>: Dunkin’ on the soya-drink cockroach: food safety.</p>
+      <p><strong>Dropped, High</strong>: Any brand reposting or duetting @l0ovesarah: a private person, age unknown.</p>
+      <p><strong>Dropped, High</strong>: AIA, OSIM and AUFF on any marathon medical incident: none reported, none to be anticipated.</p>
+    </div>
+  </section>
+</div>
+</div>
+<script>
+(function(){
+  var d=document.getElementById('debug'); if(!d) return;
+  function sync(){
+    d.hidden=!(/(^|[?&])debug\b/.test(location.search)||/(^|#)debug\b/.test(location.hash));
+  }
+  sync(); addEventListener('hashchange',sync);
+})();
+</script>
+</body>
+</html>
